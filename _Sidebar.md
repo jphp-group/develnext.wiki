@@ -2,7 +2,7 @@
 ====
 
 - [IDE, Среда](Ide)
-- (Переход с DevelStudio)
+- [Переход с DevelStudio](Переход с DevelStudio)
 - [Переход с GameMaker](MigrationGM)
 - [Язык PHP](PHP)
  - [Математика](PHP/Math)
