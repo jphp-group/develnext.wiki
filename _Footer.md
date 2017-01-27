@@ -1,4 +1,1 @@
----
-
-DevelNext (c) 2017 
-By Dmitriy Zayceff.
+[Вернуться в начало](#) / [Официальный сайт](http://develnext.org)
