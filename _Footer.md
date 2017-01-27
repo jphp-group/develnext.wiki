@@ -1,1 +1,5 @@
-[Вернуться в начало](#) / [Официальный сайт](http://develnext.org)
+[Вернуться в начало](#)
+
+---
+
+[develnext.org](http://develnext.org) (c) 2017
