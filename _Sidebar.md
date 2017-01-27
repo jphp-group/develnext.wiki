@@ -4,7 +4,7 @@
 - [IDE, Среда](IDE, Среда)
 - [Переход с DevelStudio](Переход с DevelStudio)
 - [Переход с GameMaker](Переход с GameMaker)
-- [Язык PHP](Язык PHP)
+- Язык PHP
  - [Математика](PHP/Math)
  - [Строки и текст](PHP/Strings)
  - [Массивы и списки](PHP/Arrays)
