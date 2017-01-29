@@ -1,5 +1,3 @@
-## Список возможных временных зон (Timezone)
-
 ```
 Africa/Abidjan
 Africa/Accra
