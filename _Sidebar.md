@@ -1,5 +1,5 @@
-Меню
-====
+F.A.Q.
+=====
 
 - [IDE, Среда](IDE, Среда)
 - [Переход с DevelStudio](Переход с DevelStudio)
