@@ -17,6 +17,20 @@
 - [saturation](#saturation-double)
 - [webValue](#webvalue-string)
 
+#### Методы
+- [Конструктор](#__construct) `__construct`
+- [grayscale()](#grayscale)
+- [invert()](#invert)
+- [saturate()](#saturate)
+- [desaturate()](#desaturate)
+- [interpolate()](#interpolate)
+- [getRGB()](#getrgb)
+- [getWebValue()](#getwebvalue)
+
+#### Статичные методы
+- [of()](#of)
+- [rgb()](#rgb)
+
 ---
 
 ## Свойства
