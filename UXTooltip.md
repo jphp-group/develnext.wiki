@@ -1,0 +1,2 @@
+- **class** `UXTooltip` (`php\gui\UXTooltip`)
+- наследует класс [`UXPopupWindow`](UXPopupWindow) (`php\gui\UXPopupWindow`)
