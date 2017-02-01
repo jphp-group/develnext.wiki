@@ -1,8 +1,8 @@
 - **class** `UXnode` (`php\gui\UXNode`)
 
 #### Свойства
-+ [id](#id-string)
-+ [style](#style-string)
+- [id](#id-string)
+- [style](#style-string)
 
 #### Методы
 
@@ -37,15 +37,12 @@ $this->button->id = 'new_value';
 
 ---
 
+### `$parent` ([UXParent](UXParent))
+>  Родительский компонент.
+
+---
 
 ```php
-
-
-    /**
-     * Родительский компонент.
-     * @var UXParent
-     */
-    public $parent;
 
     /**
      * Эффекты компонента.
