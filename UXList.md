@@ -9,11 +9,18 @@
 - [Конструктор](#__construct) `__construct`
 - Системные
  - [count()](#count)
+ - [indexOf()](#indexof)
  - [has()](#has)
  - [add()](#add)
  - [addAll()](#addall)
  - [insert()](#insert)
  - [insertAll()](#insertall)
+ - [replace()](#replace)
+ - [setAll()](#setAll)
+ - [remove()](#remove)
+ - [removeByIndex()](#removebyindex)
+ - [clear()](#clear)
+ - [last()](#last)
 
 ---
 
