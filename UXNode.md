@@ -10,7 +10,7 @@ abstract class UXNode
 
 ---
 
-## `public $id`
+### `public $id`
 Идентификатор.
 
 ```php
