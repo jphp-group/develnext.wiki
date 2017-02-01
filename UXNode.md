@@ -4,7 +4,7 @@
 - Системные
   - [id](#id-string), [parent](#parent-uxparent), [scene](#scene-uxscene), [form](#form-uxform),  [window](#window-uxwindow)
 - Внешний вид
-  - [style](#style-string), [effects](#effects-uxeffectpipeline), [clip](#clip-uxnode)
+  - [style](#style-string), [effects](#effects-uxeffectpipeline), [clip](#clip-uxnode), [classes](#classes-array), [classesString](#classesString-string)
 
 #### Методы
 
