@@ -21,17 +21,4 @@ F.A.Q.
 
 API
 ===
-
-- [GUI](GUI)
-  - [UXNode](UXNode)
-  - [UXList](UXList), [UXImage](UXImage), [UXColor](UXColor)
-  - [UXLabeled](UXLabeled)
-    - [UXButton](UXButton)
-    - [UXLabel](UXLabel)
-  - [UXCanvas](UXCanvas)
-  - [UXImageView](UXImageView)
-  - [UXImageArea](UXImageArea)
-  - [UXAlert](UXAlert)
-- [Strings](Strings)
-- [Regex](Regex)
-- [Files](Files)
+[UXNode](UXNode), [UXList](UXList), [UXImage](UXImage), [UXColor](UXColor)
