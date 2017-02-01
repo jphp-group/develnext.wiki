@@ -7,6 +7,7 @@
 
 #### Свойства
 > Все свойства только для чтения!
+
 - [red](#red-double)
 - [green](#green-double)
 - [blue](#blue-double)
