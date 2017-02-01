@@ -30,8 +30,7 @@ API
 
 - [GUI](GUI)
   - [UXNode](UXNode)
-  - [UXList](UXList)
-  - [UXImage](UXImage)
+  - [UXList](UXList), [UXImage](UXImage), [UXColor](UXColor)
   - [UXLabeled](UXLabeled)
     - [UXButton](UXButton)
     - [UXLabel](UXLabel)
