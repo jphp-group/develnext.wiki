@@ -27,17 +27,17 @@ $this->button->id = 'new_value';
 
 ## Свойства
 
-### `$id` (string)
+### `id` (string)
 > Идентификатор.
 
 ---
 
-### `$style` (string)
+### `style` (string)
 > CSS стили компонента в одну строку.
 
 ---
 
-### `$parent` ([UXParent](UXParent))
+### `parent` ([UXParent](UXParent))
 >  Родительский компонент.
 
 ---
