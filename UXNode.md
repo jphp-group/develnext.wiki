@@ -1,8 +1,8 @@
 - **class** `UXnode` (`php\gui\UXNode`)
 
 #### Свойства
-- [id](#id-string)
-- [style](#style-string)
+- ->[id](#id-string)
+- ->[style](#style-string)
 
 #### Методы
 
