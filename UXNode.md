@@ -13,7 +13,7 @@
   - [mouseTransparent](#mousetransparent-bool), [userData](#userdata-mixed), [focused](#focused-bool), [focusTraversable](#focustraversable-bool)
 
 #### Методы
-
+- [Конструктор](#construct)
 
 
 ---
