@@ -4,6 +4,11 @@
 - [id](#id-string)
 - [style](#style-string)
 - [parent](#parent-uxparent)
+- [effects](#effects-uxeffectpipeline)
+- [clip](#clip-uxnode)
+- [scene](#scene-uxscene)
+- [form](#form-uxform)
+- [window](#window-uxwindow)
 
 #### Методы
 
@@ -56,200 +61,199 @@ CSS стили компонента в одну строку.
 ### `scene` ([UXScene](UXScene))
 Сцена, на которой находится компонент.
 
+---
+
+### `form` ([UXForm](UXForm))
+Форма, на которой находится компонент.
+
+---
+
+### `window` ([UXWindow](UXWindow))
+Окно, на котором находится компонент.
+
+---
+
+### `x` (double)
+Позиция по оси X (горизонтальная).
+
+---
+
+### `y` (double)
+Позиция по оси Y (вертикальная).
+
+---
+
+### `position` (array)
+Массив [x, y], позиция по x и y.
+
 ```php
-    /**
-     * Форма компонента.
-     * @var UXForm
-     */
-    public $form;
+$button->position = [10, 30]; // 10 - x, 30 - y
 
-    /**
-     * --RU--
-     * Окно компонента
-     * @var UXWindow
-     */
-    public $window;
+list($x, $y) = $button->position;
+```
 
-    /**
-     * Позиция по X.
-     *
-     * @var double
-     */
-    public $x;
+---
 
-    /**
-     * Позиция по Y.
-     *
-     * @var double
-     */
-    public $y;
+### `translateX` (double)
+Смещение по X от начального значения.
 
-    /**
-     * Смещение по X.
-     * @var double
-     */
-    public $translateX;
+---
 
-    /**
-     * Смещение по Y.
-     * @var double
-     */
-    public $translateY;
+### `translateY` (double)
+Смещение по Y от начального значения.
 
-    /**
-     * @var double
-     */
-    public $translateZ;
+---
 
-    /**
-     * @var double
-     */
-    public $scaleX;
+### `translateZ` (double)
+Смещение по Z от начального значения.
 
-    /**
-     * @var double
-     */
-    public $scaleY;
+---
 
-    /**
-     * @var double
-     */
-    public $scaleZ;
+### `scaleX` (double)
+Масштабирование по X, в процентах от 0 до 1 и выше.
 
-    /**
-     * Экранная позиция по X
-     * @var double
-     */
-    public $screenX;
+```
+$button->scaleX = 2.0; // растянуть кнопку в 2 раза, 200% - от начального размера.
+```php
 
-    /**
-     * Экранная позиция по Y
-     * @var double
-     */
-    public $screenY;
+---
 
-    /**
-     * Ширина компонента.
-     * @var double
-     */
-    public $width;
+### `scaleY` (double)
+Масштабирование по Y, в процентах от 0 до 1 и выше.
 
-    /**
-     * Высота компонента.
-     * @var double
-     */
-    public $height;
+---
 
-    /**
-     * Размеры (ширина, высота)
-     * @var double[]
-     */
-    public $size;
+### `screenX` (double)
+Абсолютная позиция компонента по X (горизонтали) на экране.
 
-    /**
-     * Позиция (x, y)
-     * @var double[]
-     */
-    public $position;
+---
 
-    /**
-     * Видимость
-     * @var bool
-     */
-    public $visible = true;
+### `screenY` (double)
+Абсолютная позиция компонента по Y (вертикали) на экране.
 
-    /**
-     * @var bool
-     */
-    public $managed = true;
+---
 
-    /**
-     * Доступность
-     * @var bool
-     */
-    public $enabled = true;
+### `width` (double)
+Ширина компонента.
 
-    /**
-     * Прозрачность от 0 до 1.
-     * @var double
-     */
-    public $opacity = 1;
+---
 
-    /**
-     * --RU--
-     * Угол поворота (от 0 до 360).
-     * @var double 0..360
-     */
-    public $rotate = 0;
+### `height` (double)
+Высота компонента.
 
-    /**
-     * Сфокусированный.
-     * @readonly
-     * @var bool
-     */
-    public $focused = false;
+---
 
-    /**
-     * Доступность фокусировки через Tab.
-     * @var bool
-     */
-    public $focusTraversable = true;
+### `size` (array)
+Размеры компонента [width, height] в виде массива.
 
-    /**
-     * Список CSS классов.
-     * @readonly
-     * @var UXList of string
-     */
-    public $classes;
+```php
+$button->size = [100, 30]; // ширина 100, высота 30
 
-    /**
-     * Список CSS классов одной строкой через пробел.
-     * @var string
-     */
-    public $classesString;
+list($width, $height) = $button->size;
+```
 
-    /**
-     * Пользовательские данные.
-     * @var mixed
-     */
-    public $userData = null;
+---
 
-    /**
-     * Игнорирование действий мышки.
-     * @var bool
-     */
-    public $mouseTransparent = false;
+### `visible` (bool)
+Видимость компонента, по-умолчанию `true`.
 
-    /**
-     * Курсор
-     * @var string|UXImage
-     */
-    public $cursor = 'DEFAULT';
+---
 
-    /**
-     * Якорь.
-     * @var double|null
-     */
-    public $leftAnchor, $rightAnchor, $topAnchor, $bottomAnchor = null;
+### `managed` (bool)
+Учитывать ли размеры компонента при расчете в различных лэйаутах (layout), по-умолчанию `true`.
 
-    /**
-     * Якоря для фиксации размеров и позиции.
-     * @var array
-     */
-    public $anchors = [];
+---
 
-    /**
-     * @readonly
-     * @var array
-     */
-    public $layoutBounds = ['x' => 0.0, 'y' => 0.0, 'z' => 0.0, 'width' => 0.0, 'height' => 0.0, 'depth' => 0.0];
+### `enabled` (bool)
+Доступность компонента, по-умолчанию `true`.
 
-    /**
-     * @readonly
-     * @var array
-     */
-    public $boundsInParent = ['x' => 0.0, 'y' => 0.0, 'z' => 0.0, 'width' => 0.0, 'height' => 0.0, 'depth' => 0.0];
+---
 
+### `opacity` (bool)
+Полупрозрачность компонента, от 0 до 1, где 0 - полная невидимость, 1 - полная непрозрачность. По-умолчанию `1.0`.
+
+```php
+$button->opacity = 0.7; // 70% от видимости объекта.
+```
+
+---
+
+### `rotate` (double)
+Угол наклона компонента, от 0 до 360 градусов, по-умолчанию `0`.
+
+---
+
+### `focused` (bool)
+> **Только для чтения**
+Стоит ли на компоненте фокус, да - `true`, нет - `false`.
+
+---
+
+### `focusTraversable` (bool)
+Доступность фокусировки через клавишу `tab`, по-умолчанию `true`.
+
+---
+
+### `classes` ([UXList](UXList))
+Список css классов для применения JavaFX стилей.
+
+```php
+$button->classes->add('my-button');
+```
+
+---
+
+### `classesString` (string)
+Список css классов в виде одной строки, а не UXList, где все классы отделены между собой пробелом.
+
+```
+$button->classesString = 'my-button other-class';
+```
+
+---
+
+### `userData` (mixed)
+Любые пользовательские данные, которые необходимо хранить внутри компонента. См. также метод `data()`.
+
+```php
+$button->userData = 'my data string';
+$button->userData = ['abcd', 'xyz', 3478];
+```
+
+> Свойство может хранить любые значения - строки, числа, массивы, объекты и т.д.
+
+---
+
+### `mouseTransparent` (bool)
+Игнорирование действий курсора, по-умолчанию `false`. Если опция включения, компонент перестанет реагировать на любые клики мышкой, хотя останется видимым и реагирующим на другие события.
+
+---
+
+### `cursor` (string / (UXImage)[UXImage])
+Курсор при наведении на компонент, по-умолчанию `DEFAULT`. Либо строка (символьный код курсора), либо изображение (UXImage) - изображение курсора.
+
+---
+
+### `layoutBounds` (array)
+> **Только для чтения**
+Размеры и позиция компонента внутри его лэйаута (layout), массив вида:
+
+```php
+['x' => 0.0, 'y' => 0.0, 'z' => 0.0, 'width' => 0.0, 'height' => 0.0, 'depth' => 0.0]
+```
+
+---
+
+### `boundsInParent` (array)
+Размеры и позиция компонента относительно его родительского компонента, массив вида:
+
+```php
+['x' => 0.0, 'y' => 0.0, 'z' => 0.0, 'width' => 0.0, 'height' => 0.0, 'depth' => 0.0]
+```
+
+---
+
+```php
     /**
      * UXNode constructor.
      */
