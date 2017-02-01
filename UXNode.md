@@ -227,7 +227,7 @@ $button->userData = ['abcd', 'xyz', 3478];
 
 ---
 
-### `cursor` (string / (UXImage)[UXImage])
+### `cursor` (string / [UXImage](UXImage))
 Курсор при наведении на компонент, по-умолчанию `DEFAULT`. Либо строка (символьный код курсора), либо изображение (UXImage) - изображение курсора.
 
 ---
