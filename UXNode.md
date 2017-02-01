@@ -263,7 +263,7 @@ $button->userData = ['abcd', 'xyz', 3478];
 
 ### `data()`
 ```php
-data(string $name[, mixed $value])
+data(string $name[, mixed $value]): mixed
 ```
 Метод для хранения и получения пользовательских данных из компонента. Позволяет хранить любые данные, связанные с компонентов. 
 
@@ -279,114 +279,91 @@ $value = $button->data('key');
 
 ---
 
+### `screenToLocal()`
 ```php
-    
-    /**
-     * Getter and Setter for object data
-     * @param string $name
-     * @param mixed $value (optional)
-     * @return mixed
-     */
-    public function data($name, $value)
-    {
-    }
+screenToLocal(double $x, double $y): array
+```
+Переводит координаты (x, y) из абсолютных (экранных) в локальные. Возвращает массив координат `[x, y]`.
 
-    /**
-     * @param $x
-     * @param $y
-     * @return array [x, y]
-     */
-    public function screenToLocal($x, $y)
-    {
-    }
+---
 
-    /**
-     * Возвращает скриншот компонента.
-     * @return UXImage
-     */
-    public function snapshot()
-    {
-    }
+### snapshot()
+```php
+snapshot(): UXImage
+```
+Делает скриншот компонента и возвращает его в виде картинки объекта [UXImage](UXImage).
 
-    /**
-     * Ищет и возвращает один компонент по css селектору.
-     *
-     * @param string $selector
-     *
-     * @return UXNode
-     */
-    public function lookup($selector)
-    {
-    }
+---
 
-    /**
-     * Ищет и возвращает все компоненты по css селектору.
-     *
-     * @param $selector
-     *
-     * @return UXNode[]
-     */
-    public function lookupAll($selector)
-    {
-    }
+### lookup()
+```php
+lookup(string $selector): UXNode
+```
+Ищет первый компонент среди содержимого по css селектору и возвращает его. Если ничего не найдено, возвращает `null`.
 
-    /**
-     * @param double $width
-     * @param double $height
-     */
-    public function resize($width, $height)
-    {
-    }
+---
 
-    /**
-     * @param double $x
-     * @param double $y
-     */
-    public function relocate($x, $y)
-    {
-    }
+### `lookupAll`
+```php
+lookupAll($selector): UXNode[]
+```
+Ищет все компоненты среди содержимого по css селектору и возвращает их. Если ничего не найдено, возвращает пустой массив.
 
-    /**
-     * Переместить компонент поверх объектов.
-     */
-    public function toFront()
-    {
-    }
+---
 
-    /**
-     * Переместить компонент под объекты.
-     */
-    public function toBack()
-    {
-    }
+### `resize()`
+```php
+resize(double $width, double $height)
+```
+Меняет ширину и высотку компонента. См. также свойство `[size](#size-array)`.
 
-    /**
-     * Перевести фокус на объект.
-     */
-    public function requestFocus()
-    {
-    }
+---
 
-    /**
-     * Скрыть объект.
-     */
-    public function hide()
-    {
-    }
+### `relocate()`
+```php
+relocate(double $x, double $y)
+```
+Меняет позицию (x, y) компоненту. См. также свойство `[position](#position-array)`.
 
-    /**
-     * Показать объект.
-     */
-    public function show()
-    {
-    }
+---
 
-    /**
-     * Скрыть объект если он видимый, показать если невидим.
-     */
-    public function toggle()
-    {
-    }
+### `toFront()`
+Переместить компонент поверх всех объектов.
+
+---
+
+### `toBack()`
+Переместить компонент под все объекты.
+
+---
+
+### `requestFocus()`
+Перевести фокус на объект.
+
+---
+
+### `hide()`
+Скрыть объект, см. также свойство `[visible](#visible-bool)`.
+
+---
+
+### `show()`
+Показать объект, см. также свойство `[visible](#visible-bool)`.
+
+---
+
+### `toggle()`
+Показать объект если он скрыт и скрыть объект если он отображается, см. также свойство `[visible](#visible-bool)`.
+
+---
+
+### `isFree()`
+```php isFree(): bool```
+Возвращает true, если объект не находится ни на каком другом объекте.
+
+---
+
+```php
 
     /**
      * Возвращает true, если объект не находится ни на каком другом объекте.
