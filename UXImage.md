@@ -24,12 +24,12 @@
 ## Свойства
 
 ### `width` (double)
-Высота изображения в пикселях.
+Ширина изображения в пикселях.
 
 ---
 
 ### `height` (double)
-Ширина изображения в пикселях.
+Высота изображения в пикселях.
 
 ---
 
@@ -39,3 +39,20 @@
 ---
 
 ## Методы
+
+### `__construct()`
+```php
+__construct(Stream|string $stream [, bool $requiredWidth, bool $requiredHeight, $proportional = true])
+```
+
+```php
+$image = new UXImage('path/to/image.png');
+```
+
+---
+
+### `getPixelColor()`
+```php
+getPixelColor(int $x, int $y): UXColor
+```
+Возвращает цвет пикселя изображения по `x, y`, результат объект класса [UXColor](UXColor).
