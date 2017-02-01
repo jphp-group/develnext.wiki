@@ -389,59 +389,45 @@ startDrag(array $modes): UXDragboard
 
 ---
 
+### `on()`
 ```php
+on(string $event, callable $handler, $group = 'general')
+```
+Метод добавляет функцию-слушатель `$handler` на определенное событие `$event` компонента. Также можно указать `$group` - символьный код функции-слушателя, под каждым таким кодом может располагаться только одна функция-слушатель, поэтому повторный вызов `on()` с одинаковым значением `$group` перезапишет слушателя события.
 
-    /**
-     * @param string|array $name (optional)
-     * @param string $value (optional)
-     * @return string|array|void
-     */
-    public function css($name, $value)
-    {
-    }
+```php
+$button->on('click', function ($e) {
+    alert('Привет мир');
+});
+```
 
-    /**
-     * @param string $event
-     * @param callable $handler
-     * @param string $group
-     */
-    public function on($event, callable $handler, $group = 'general')
-    {
-    }
+---
 
-    /**
-     * @param string $event
-     * @param string $group (optional)
-     */
-    public function off($event, $group)
-    {
-    }
+### `off()`
+```php
+off(string $event[, string $group])
+```
+Отключить функцию-слушателя от события компонента. Если передать `$group`, то будет отключена лишь одна функция-слушатель под этим символьным кодом.
 
-    /**
-     * @param string $event
-     * @param UXEvent $e (optional)
-     */
-    public function trigger($event, UXEvent $e)
-    {
-    }
+---
 
-    /**
-     * Use observer() ..
-     * @deprecated
-     * @param string $property
-     * @param callable $listener (UXNode $self, $property, $oldValue, $newValue)
-     */
-    public function watch($property, callable $listener)
-    {
-    }
+### `trigger()`
+```php
+trigger($event[, UXEvent $e])
+```
+Вызвать на выполнение все функции-слушатели определенного события компонента.
 
-    /**
-     * @param string $property
-     * @return UXValue
-     * @throws IllegalArgumentException
-     */
-    public function observer($property)
-    {
-    }
-}
+---
+
+### `observer()`
+```php
+observer(string $property): UXValue
+```
+Добавляет слушателя на изменение определенного свойства компонента. Не на все свойства компонента можно добавить слушателя.
+
+```php
+// при изменении видимости компонента.
+$button->observer('visible')->addListener(function($oldValue, $newValue) {
+    alert("Старое значение = $oldValue \nНовое значение = $newValue");
+});
 ```
