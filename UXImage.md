@@ -97,6 +97,10 @@ save(Stream|string $to, string $format = 'png')
 - `jpg`, `jpeg`
 - `gif`
 
+```php
+$image->save('path/to/image.jpg', 'jpg');
+```
+
 ---
 
 ## Статичные методы
