@@ -19,3 +19,19 @@
 
 ### `dpi` (double)
 DPI значение экрана. [https://ru.wikipedia.org/wiki/Dots_per_inch](https://ru.wikipedia.org/wiki/Dots_per_inch)
+
+---
+
+### `bounds` (array)
+Размеры экрана в виде массива:
+```php
+['x' => 0, 'y' => 0, 'width' => 0, 'height' => 0]
+```
+
+---
+
+### `visualBounds` (array)
+Визуальные параметры экрана в виде массива:
+```php
+['x' => 0, 'y' => 0, 'width' => 0, 'height' => 0]
+```
