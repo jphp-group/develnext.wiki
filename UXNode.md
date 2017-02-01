@@ -14,6 +14,10 @@
 
 #### Методы
 - [Конструктор](#__construct) `__construct`
+- События
+ - [on()](#on), [off()](#off), [trigger()](#trigger), [observer()](#observer)
+- Другое
+ - [data()](#data), 
 
 
 ---
