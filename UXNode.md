@@ -315,7 +315,7 @@ lookupAll($selector): UXNode[]
 ```php
 resize(double $width, double $height)
 ```
-Меняет ширину и высотку компонента. См. также свойство `[size](#size-array)`.
+Меняет ширину и высотку компонента. См. также свойство [`size`](#size-array).
 
 ---
 
@@ -323,7 +323,7 @@ resize(double $width, double $height)
 ```php
 relocate(double $x, double $y)
 ```
-Меняет позицию (x, y) компоненту. См. также свойство `[position](#position-array)`.
+Меняет позицию (x, y) компоненту. См. также свойство [`position`](#position-array).
 
 ---
 
@@ -343,7 +343,7 @@ relocate(double $x, double $y)
 ---
 
 ### `hide()`
-Скрыть объект, см. также свойство `[visible](#visible-bool)`.
+Скрыть объект, см. также свойство [`visible`](#visible-bool).
 
 ---
 
@@ -358,42 +358,38 @@ relocate(double $x, double $y)
 ---
 
 ### `isFree()`
-```php isFree(): bool```
+```php 
+isFree(): bool
+```
 Возвращает true, если объект не находится ни на каком другом объекте.
 
 ---
 
+### `free()`
+Уничтожить объект, удалить его с родительского компонента.
+
+---
+
+### `startFullDrag()`
+Начать полную процедуру drag-n-drop для компонента.
+
+---
+
+### `startDrag()`
 ```php
+startDrag(array $modes): UXDragboard
+```
+Начать процедуру drag-n-drop для компонента в различных режимах работу `$modes`. `$modes` это массив строк, режимы могут быть следующих видов:
 
-    /**
-     * Возвращает true, если объект не находится ни на каком другом объекте.
-     * @return bool
-     */
-    public function isFree()
-    {
-    }
+- `MOVE` - перемещение
+- `COPY` - копирование
+- `LINK` - связывание
 
-    /**
-     * Уничтожить объект.
-     */
-    public function free()
-    {
-    }
+Метод возвращает объект [UXDragboard](UXDragboard).
 
-    /**
-     * Start drag and drop
-     */
-    public function startFullDrag()
-    {
-    }
+---
 
-    /**
-     * @param array $modes variants MOVE, COPY, LINK
-     * @return UXDragboard
-     */
-    public function startDrag(array $modes)
-    {
-    }
+```php
 
     /**
      * @param string|array $name (optional)
