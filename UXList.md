@@ -8,7 +8,12 @@
 #### Методы
 - [Конструктор](#__construct) `__construct`
 - Системные
- - [count()](#count), [has()](#has), [add()](#add), [addAll()](#addall), [insert()](#insert), [insertAll()](#insertall)
+ - [count()](#count)
+ - [has()](#has)
+ - [add()](#add)
+ - [addAll()](#addall)
+ - [insert()](#insert)
+ - [insertAll()](#insertall)
 
 ---
 
