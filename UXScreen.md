@@ -60,7 +60,7 @@ $height = $screen['height'];
 Возвращает список экранов в виде массива объектов класса `UXScreen`:
 
 ```php
-$screens = UXScreen:getScreens();
+$screens = UXScreen::getScreens();
 
 foreach ($screens as $screen) {
    pre($screen);
