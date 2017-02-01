@@ -56,3 +56,58 @@ $image = new UXImage('path/to/image.png');
 getPixelColor(int $x, int $y): UXColor
 ```
 Возвращает цвет пикселя изображения по `x, y`, результат объект класса [UXColor](UXColor).
+
+---
+
+### `getPixelARGB()`
+```php
+getPixelARGB(int $x, int $y): int
+```
+Возвращает цвет пикселя изображения по `x, y` в виде целого числа, alpha прозрачность входит в это значение наряду с R, G и B.
+
+---
+
+### `cancel()`
+Отменяет загрузку изображения, актуально для фоновых загрузок изображений по url.
+
+---
+
+### `isError()`
+```php
+isError(): bool
+```
+Возвращает `true` если при загрузке изображения произошла ошибка, например, формат изображения неверный. 
+
+---
+
+### `isBackgroundLoading()`
+```php
+isBackgroundLoading(): bool
+```
+Возвращает `true` если изображение еще загружается, актуально для фоновых загрузок изображений по url.
+
+---
+
+### `save()`
+```php
+save(Stream|string $to, string $format = 'png')
+```
+Сохраняет изображение в файл или поток (Stream) в формате `$format`. Поддерживаемые форматы:
+- `png`
+- `jpg`, `jpeg`
+- `gif`
+
+---
+
+## Статичные методы
+
+### `ofUrl()`
+```php
+ofUrl(string $url, bool $background = false)  
+```
+Загружает изображения по url.
+
+```php
+// фоновая загрузка изображения, $background - true
+$image = UXImage::ofUrl('http://example.com/image.png', true); 
+```
