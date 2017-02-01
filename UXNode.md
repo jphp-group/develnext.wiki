@@ -7,7 +7,6 @@
 abstract class UXNode
 {
     /**
-     * --RU--
      * Идентификатор.
      * @var string
      */
@@ -21,14 +20,12 @@ abstract class UXNode
     public $style;
 
     /**
-     * --RU--
      * Родительский компонент.
      * @var UXParent
      */
     public $parent;
 
     /**
-     * --RU--
      * Эффекты компонента.
      * @var UXEffectPipeline
      */
@@ -40,14 +37,12 @@ abstract class UXNode
     public $clip = null;
 
     /**
-     * --RU--
      * Сцена компонента.
      * @var UXScene
      */
     public $scene;
 
     /**
-     * --RU--
      * Форма компонента.
      * @var UXForm
      */
@@ -61,7 +56,6 @@ abstract class UXNode
     public $window;
 
     /**
-     * --RU--
      * Позиция по X.
      *
      * @var double
@@ -69,7 +63,6 @@ abstract class UXNode
     public $x;
 
     /**
-     * --RU--
      * Позиция по Y.
      *
      * @var double
@@ -77,14 +70,12 @@ abstract class UXNode
     public $y;
 
     /**
-     * --RU--
      * Смещение по X.
      * @var double
      */
     public $translateX;
 
     /**
-     * --RU--
      * Смещение по Y.
      * @var double
      */
@@ -111,49 +102,42 @@ abstract class UXNode
     public $scaleZ;
 
     /**
-     * --RU--
-     * Экранная позция по X
+     * Экранная позиция по X
      * @var double
      */
     public $screenX;
 
     /**
-     * --RU--
      * Экранная позиция по Y
      * @var double
      */
     public $screenY;
 
     /**
-     * --RU--
      * Ширина компонента.
      * @var double
      */
     public $width;
 
     /**
-     * --RU--
      * Высота компонента.
      * @var double
      */
     public $height;
 
     /**
-     * --RU--
      * Размеры (ширина, высота)
      * @var double[]
      */
     public $size;
 
     /**
-     * --RU--
      * Позиция (x, y)
      * @var double[]
      */
     public $position;
 
     /**
-     * --RU--
      * Видимость
      * @var bool
      */
@@ -165,14 +149,12 @@ abstract class UXNode
     public $managed = true;
 
     /**
-     * --RU--
      * Доступность
      * @var bool
      */
     public $enabled = true;
 
     /**
-     * --RU--
      * Прозрачность от 0 до 1.
      * @var double
      */
@@ -186,7 +168,6 @@ abstract class UXNode
     public $rotate = 0;
 
     /**
-     * --RU--
      * Сфокусированный.
      * @readonly
      * @var bool
@@ -194,14 +175,12 @@ abstract class UXNode
     public $focused = false;
 
     /**
-     * --RU--
      * Доступность фокусировки через Tab.
      * @var bool
      */
     public $focusTraversable = true;
 
     /**
-     * --RU--
      * Список CSS классов.
      * @readonly
      * @var UXList of string
@@ -209,42 +188,36 @@ abstract class UXNode
     public $classes;
 
     /**
-     * --RU--
      * Список CSS классов одной строкой через пробел.
      * @var string
      */
     public $classesString;
 
     /**
-     * --RU--
      * Пользовательские данные.
      * @var mixed
      */
     public $userData = null;
 
     /**
-     * --RU--
      * Игнорирование действий мышки.
      * @var bool
      */
     public $mouseTransparent = false;
 
     /**
-     * --RU--
      * Курсор
      * @var string|UXImage
      */
     public $cursor = 'DEFAULT';
 
     /**
-     * --RU--
      * Якорь.
      * @var double|null
      */
     public $leftAnchor, $rightAnchor, $topAnchor, $bottomAnchor = null;
 
     /**
-     * --RU--
      * Якоря для фиксации размеров и позиции.
      * @var array
      */
@@ -289,7 +262,6 @@ abstract class UXNode
     }
 
     /**
-     * --RU--
      * Возвращает скриншот компонента.
      * @return UXImage
      */
@@ -298,7 +270,6 @@ abstract class UXNode
     }
 
     /**
-     * --RU--
      * Ищет и возвращает один компонент по css селектору.
      *
      * @param string $selector
@@ -310,7 +281,6 @@ abstract class UXNode
     }
 
     /**
-     * --RU--
      * Ищет и возвращает все компоненты по css селектору.
      *
      * @param $selector
@@ -338,8 +308,6 @@ abstract class UXNode
     }
 
     /**
-     * Send to front.
-     * --RU--
      * Переместить компонент поверх объектов.
      */
     public function toFront()
@@ -347,8 +315,6 @@ abstract class UXNode
     }
 
     /**
-     * Send to back.
-     * --RU--
      * Переместить компонент под объекты.
      */
     public function toBack()
@@ -356,7 +322,6 @@ abstract class UXNode
     }
 
     /**
-     * --RU--
      * Перевести фокус на объект.
      */
     public function requestFocus()
@@ -378,14 +343,14 @@ abstract class UXNode
     }
 
     /**
-     * Скырть объект если он видимый, показать если невидим.
+     * Скрыть объект если он видимый, показать если невидим.
      */
     public function toggle()
     {
     }
 
     /**
-     * Возвращает true, если объект не находится ни накаком другом объекте.
+     * Возвращает true, если объект не находится ни на каком другом объекте.
      * @return bool
      */
     public function isFree()
