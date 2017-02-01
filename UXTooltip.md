@@ -43,5 +43,16 @@
 ### `textOverrun` (string)
 Как сокращать текст, если не хватает области для его отображения, возможные значения:
 ```php
-'CLIP', 'ELLIPSIS', 'WORD_ELLIPSIS', 'CENTER_ELLIPSIS', 'CENTER_WORD_ELLIPSIS', 'LEADING_ELLIPSIS', 'LEADING_WORD_ELLIPSIS'
+'CLIP', 'ELLIPSIS', 'WORD_ELLIPSIS', 'CENTER_ELLIPSIS', 'CENTER_WORD_ELLIPSIS', 
+'LEADING_ELLIPSIS', 'LEADING_WORD_ELLIPSIS'
 ```
+
+---
+
+### `font` ([UXFont](UXFont))
+Шрифт текста подсказки.
+
+---
+
+### `graphic` ([UXNode](UXNode))
+Иконка подсказки, может быть любым визуальным компонентом, в том числе и [`UXImageView`](UXImageView).
