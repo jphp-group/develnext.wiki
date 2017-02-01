@@ -106,6 +106,5 @@ UXTooltip::install($this->button, $tooltip);
 ```php
 $tooltip = new UXTooltip();
 $tooltip->text = 'Это кнопка';
-
 $button->tooltip = $tooltip;
 ```
