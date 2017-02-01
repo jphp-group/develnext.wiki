@@ -16,3 +16,61 @@
 - [hue](#hue-double)
 - [saturation](#saturation-double)
 - [webValue](#webvalue-string)
+
+---
+
+## Свойства
+
+### `red` (double)
+Уровень красного от 0 до 1, где 1 = 100%.
+
+---
+
+### `green` (double)
+Уровень зеленого от 0 до 1, где 1 = 100%.
+
+---
+
+### `blue` (double)
+Уровень синего от 0 до 1, где 1 = 100%.
+
+---
+
+### `opcaity` (double)
+Уровень альфа-прозрачности цвета от 0 до 1, где 1 = 100% непрозрачности. 
+
+---
+
+### `brightness` (double)
+Уровень яркости цвета от 0 до 1.
+
+---
+
+### `hue` (double)
+Уровень оттенка (HUE) от 0 до 1.
+
+---
+
+### `saturation` (double)
+Уровень насыщения цвета от 0 до 1.
+
+---
+
+### `webValue` (string)
+Представление цвета в виде HTML цвета, строка начинающаяся с `#`, например `#637DFAC`.
+
+---
+
+## Методы
+
+### `__construct()`
+```php
+__construct(double $r, double $g, double $b, double $opacity = 1.0)
+```
+
+```php
+$r = 0.5;
+$g = 0.6;
+$b = 0.7;
+$color = new UXColor($r, $g, $b, 0.8);
+```
