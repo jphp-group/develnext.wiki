@@ -8,7 +8,7 @@
 - Позиция и размеры
   - [x](#x-double), [y](#y-double), [position](#position-array), [screenX](#screenX-double), [screenY](#screenY-double), [width](#width-double), [height](#height-double), [size](#size-array), [scaleX](#scalex-double), [scaleY](#scaleY-double), [layoutBounds](#layoutBounds-array), [boundsInParent](#boundsInParent-array), [managed](#managed-bool)
 - Другое
-  - [mouseTransparent](#mousetransparent-bool), [userData](#userdata-mixed)
+  - [mouseTransparent](#mousetransparent-bool), [userData](#userdata-mixed), [focused](#focused-bool)
 
 #### Методы
 
