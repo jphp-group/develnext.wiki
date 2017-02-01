@@ -12,3 +12,10 @@
 #### Статичные методы
 - [getPrimary()](#getprimary)
 - [getScreens()](#getscreens)
+
+---
+
+## Свойства
+
+### `dpi` (double)
+DPI значение экрана. [https://ru.wikipedia.org/wiki/Dots_per_inch](https://ru.wikipedia.org/wiki/Dots_per_inch)
