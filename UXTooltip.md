@@ -86,3 +86,26 @@ of($text[, UXNode $graphic])
 ```php
 $tooltip = UXTooltip::of('Моя подсказка');
 ```
+
+---
+
+### `install()`
+```php
+install(UXNode $node, UXTooltip $tooltip)
+```
+Установить компоненту `$node` подсказку, которая будет отображаться при наведении курсора.
+
+```php
+$tooltip = new UXTooltip();
+$tooltip->text = 'Это кнопка';
+
+UXTooltip::install($this->button, $tooltip);
+```
+
+> Вместо данного метода можно использовать свойство `tooltip` у визуального компонента:
+```php
+$tooltip = new UXTooltip();
+$tooltip->text = 'Это кнопка';
+
+$button->tooltip = $tooltip;
+```
