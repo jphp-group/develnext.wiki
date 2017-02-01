@@ -27,3 +27,8 @@ F.A.Q.
 
 API
 ===
+
+- [GUI](GUI)
+- [Strings](Strings)
+- [Regex](Regex)
+- [Files](Files)
