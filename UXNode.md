@@ -6,12 +6,17 @@
 ```php
 abstract class UXNode
 {
+```
+
+```php
     /**
      * Идентификатор.
      * @var string
      */
     public $id;
+```
 
+```php
     /**
      * --RU--
      * CSS стили компонента в одну строку.
