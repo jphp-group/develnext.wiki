@@ -8,6 +8,8 @@ abstract class UXNode
 {
 ```
 
+---
+
 ```php
     /**
      * Идентификатор.
@@ -15,6 +17,8 @@ abstract class UXNode
      */
     public $id;
 ```
+
+---
 
 ```php
     /**
