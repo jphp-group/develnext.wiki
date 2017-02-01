@@ -14,6 +14,8 @@
 
 #### Методы
 - [Конструктор](#__construct) `__construct`
+- Внешний вид
+ - [relocate()](#relocate), [resize()](#resize), [hide()](#hide), [show()](#show), [toggle()](#toggle), [toFront()](#tofront), [toBack()](#toback)
 - События
  - [on()](#on), [off()](#off), [trigger()](#trigger), [observer()](#observer)
 - Другое
