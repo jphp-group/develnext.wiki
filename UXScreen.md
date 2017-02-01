@@ -48,10 +48,10 @@ DPI значение экрана. [https://ru.wikipedia.org/wiki/Dots_per_inch]
 ```php
 $screen = UXScreen::getPrimary();
 
-$x = $screen['x'];
-$y = $screen['y'];
-$width = $screen['width'];
-$height = $screen['height'];
+$x = $screen->bounds['x'];
+$y = $screen->bounds['y'];
+$width = $screen->bounds['width'];
+$height = $screen->bounds['height'];
 ```
 
 ---
