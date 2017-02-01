@@ -1,3 +1,7 @@
+API
+===
+[UXNode](UXNode), [UXList](UXList), [UXImage](UXImage), [UXColor](UXColor)
+
 F.A.Q.
 =====
 
@@ -16,9 +20,3 @@ F.A.Q.
 - [Лаунчеры и оболочки](Лаунчеры и оболочки)
 - [SQL, Базы данных](SQL, Базы данных)
 - [Разное](Разное)
-
----
-
-API
-===
-[UXNode](UXNode), [UXList](UXList), [UXImage](UXImage), [UXColor](UXColor)
