@@ -1,14 +1,10 @@
 - **class** `UXnode` (`php\gui\UXNode`)
 
 #### Свойства
-- [id](#id-string)
-- [style](#style-string)
-- [parent](#parent-uxparent)
-- [effects](#effects-uxeffectpipeline)
-- [clip](#clip-uxnode)
-- [scene](#scene-uxscene)
-- [form](#form-uxform)
-- [window](#window-uxwindow)
+- Системные
+  - [id](#id-string), [parent](#parent-uxparent), [scene](#scene-uxscene), [form](#form-uxform),  [window](#window-uxwindow)
+- Внешний вид
+  - [style](#style-string), [effects](#effects-uxeffectpipeline), [clip](#clip-uxnode)
 
 #### Методы
 
