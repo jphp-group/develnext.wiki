@@ -43,25 +43,20 @@ CSS стили компонента в одну строку.
 
 ---
 
+### `effects` ([UXEffectPipeline](UXEffectPipeline))
+Эффекты компонента.
+
+---
+
+### `clip` ([UXNode](UXNode))
+Компонент, по очертанию которого обрезается текущий компонент, по-умолчанию `null`.
+
+---
+
+### `scene` ([UXScene](UXScene))
+Сцена, на которой находится компонент.
+
 ```php
-
-    /**
-     * Эффекты компонента.
-     * @var UXEffectPipeline
-     */
-    public $effects;
-
-    /**
-     * @var UXNode
-     */
-    public $clip = null;
-
-    /**
-     * Сцена компонента.
-     * @var UXScene
-     */
-    public $scene;
-
     /**
      * Форма компонента.
      * @var UXForm
