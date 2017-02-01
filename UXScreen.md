@@ -35,3 +35,21 @@ DPI значение экрана. [https://ru.wikipedia.org/wiki/Dots_per_inch]
 ```php
 ['x' => 0, 'y' => 0, 'width' => 0, 'height' => 0]
 ```
+
+> Данный метод учитывает только рабочую область экрана, не захватывая таскбар операционной системы.
+
+---
+
+## Статичные методы
+
+### `getPrimary()`
+Возвращает основной экран пользователя в виде объекта класса `UXScreen`.
+
+```php
+$screen = UXScreen::getPrimary();
+
+$x = $screen['x'];
+$y = $screen['y'];
+$width = $screen['width'];
+$height = $screen['height'];
+```
