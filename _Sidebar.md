@@ -29,6 +29,16 @@ API
 ===
 
 - [GUI](GUI)
+  - [UXNode](UXNode)
+  - [UXList](UXList)
+  - [UXImage](UXImage)
+  - [UXLabeled](UXLabeled)
+    - [UXButton](UXButton)
+    - [UXLabel](UXLabel)
+  - [UXCanvas](UXCanvas)
+  - [UXImageView](UXImageView)
+  - [UXImageArea](UXImageArea)
+  - [UXAlert](UXAlert)
 - [Strings](Strings)
 - [Regex](Regex)
 - [Files](Files)
