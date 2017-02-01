@@ -5,6 +5,8 @@
 ---
 
 #### Свойства
+> Все свойства только для чтения!
+
 - [dpi](#dpi-double)
 - [bounds](#bounds-array)
 - [visualBounds](#visualbounds-array)
