@@ -3,6 +3,7 @@
 #### Свойства
 - [id](#id-string)
 - [style](#style-string)
+- [parent](#parent-uxparent)
 
 #### Методы
 
