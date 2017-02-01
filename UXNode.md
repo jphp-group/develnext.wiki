@@ -1,5 +1,9 @@
 - **class** `UXnode` (`php\gui\UXNode`)
 
+#### Описание
+
+Базовый класс для всех визуальных компонентов в DevelNext. От этого класса наследуются кнопки, тексты, списки и все остальное. Это означает, что все визуальные компоненты имеют методы и свойства описанные ниже!
+
 #### Свойства
 - Системные
   - [id](#id-string), [parent](#parent-uxparent), [scene](#scene-uxscene), [form](#form-uxform),  [window](#window-uxwindow)
@@ -11,10 +15,6 @@
   - [mouseTransparent](#mousetransparent-bool), [userData](#userdata-mixed), [focused](#focused-bool), [focusTraversable](#focustraversable-bool)
 
 #### Методы
-
-#### Описание
-
-Базовый класс для всех визуальных компонентов в DevelNext. От этого класса наследуются кнопки, тексты, списки и все остальное. Это означает, что все визуальные компоненты имеют методы и свойства описанные ниже!
 
 ---
 
