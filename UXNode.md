@@ -5,6 +5,8 @@
   - [id](#id-string), [parent](#parent-uxparent), [scene](#scene-uxscene), [form](#form-uxform),  [window](#window-uxwindow)
 - Внешний вид
   - [style](#style-string), [effects](#effects-uxeffectpipeline), [clip](#clip-uxnode), [classes](#classes-array), [classesString](#classesString-string)
+- Позиция и размеры
+  - [x](#x-double), [y](#y-double), [position](#position-array), [screenX](#screenX-double), [screenY](#screenY-double), [width](#width-double), [height](#height-double), [size](#size-array), [scaleX](#scalex-double), [scaleY](#scaleY-double), [layoutBounds](#layoutBounds-array), [boundsInParent](#boundsInParent-array)
 
 #### Методы
 
