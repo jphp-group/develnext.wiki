@@ -21,6 +21,7 @@
  - [removeByIndex()](#removebyindex)
  - [clear()](#clear)
  - [last()](#last)
+ - [addListener()](#addlistener)
 
 ---
 
