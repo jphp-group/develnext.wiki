@@ -108,3 +108,11 @@ $tooltip = new UXTooltip();
 $tooltip->text = 'Это кнопка';
 $button->tooltip = $tooltip;
 ```
+
+---
+
+### `uninstall()`
+```php
+uninstall(UXNode $node, UXTooltip $tooltip)
+```
+Убирает переданную подсказку с компонента `$node`.
