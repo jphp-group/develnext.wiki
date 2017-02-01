@@ -20,6 +20,8 @@
  - [relocate()](#relocate), [resize()](#resize), [hide()](#hide), [show()](#show), [toggle()](#toggle), [toFront()](#tofront), [toBack()](#toback), [requestFocus()](#requestfocus), [snapshot()](#snapshot), [screenToLocal()](#screentolocal)
 - События
  - [on()](#on), [off()](#off), [trigger()](#trigger), [observer()](#observer)
+- Другое
+ - [startFullDrag()](#startfulldrag), [startDrag()](#startdrag)
 
 
 ---
