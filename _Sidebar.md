@@ -5,9 +5,9 @@ API
 
 **Компоненты**
 
-> - [Кнопка (UXButton)](UXButton)
-   - [Плоская кнопка (UXFlatButton)](UXFlatButton)
-   - [Кнопка-переключатель (UXToggleButton)](UXToggleButton)
+- [Кнопка (UXButton)](UXButton)
+ - [Плоская кнопка (UXFlatButton)](UXFlatButton)
+ - [Кнопка-переключатель (UXToggleButton)](UXToggleButton)
 - [Список (UXListView)](UXListView)
 
 F.A.Q.
