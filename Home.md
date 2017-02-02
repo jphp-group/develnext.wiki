@@ -10,6 +10,8 @@ echo "Welcome to $DevelNext";
 F.A.Q.
 =====
 
+> Вопросы и ответы.
+
 - [IDE, Среда](IDE, Среда)
 - [Переход с DevelStudio](Переход с DevelStudio)
 - [Переход с GameMaker](Переход с GameMaker)
