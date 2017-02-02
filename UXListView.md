@@ -1,4 +1,5 @@
 - **class** `UXListView` (`php\gui\UXListView`) **extends** [`UXControl`](UXControl).
+
 ![image](https://cloud.githubusercontent.com/assets/1113915/22548607/590039de-e958-11e6-9f5a-e9e8278aa8e5.png)
 
 Класс компонента для отображений списков в GUI, в котором можно выделять элементы.
