@@ -2,7 +2,7 @@ API
 ===
 
 > - [UXNode](UXNode), [UXList](UXList), [UXImage](UXImage), [UXColor](UXColor), [UXScreen](UXScreen), [UXTooltip](UXTooltip), [UXFont](UXFont)
-> - 
+
 #### Компоненты
 > [UXListView](UXListView)
 
