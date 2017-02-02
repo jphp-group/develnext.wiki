@@ -1,4 +1,4 @@
-- **class** <img src="https://cloud.githubusercontent.com/assets/1113915/22552153/c51aa54a-e968-11e6-9157-4153014038fd.png" align="top" /> `UXFlatButton` (`php\gui\UXFlatButton`) **extends** [`UXButton`](UXButton).
+- **class** <img src="https://cloud.githubusercontent.com/assets/1113915/22552153/c51aa54a-e968-11e6-9157-4153014038fd.png" align="top" /> `UXFlatButton` (`php\gui\UXFlatButton`) **extends** [`UXButtonBase`](UXButtonBase).
 
 Класс компонента для отображения плоских кнопок.
 
@@ -9,8 +9,8 @@
 ---
 
 #### Свойства
-- См. у класса родителя [`UXButton`](UXButton).
+- См. у класса родителя [`UXButtonBase`](UXButtonBase).
 
 #### Методы
 - [Конструктор (`new`)](#__construct) `__construct`
-- См. у класса родителя [`UXButton`](UXButton).
+- См. у класса родителя [`UXButtonBase`](UXButtonBase).
