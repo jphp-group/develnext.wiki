@@ -1,9 +1,8 @@
-API
+[API](API)
 ===
 
-> [UXNode](UXNode), [UXList](UXList), [UXImage](UXImage), [UXColor](UXColor), [UXScreen](UXScreen), [UXTooltip](UXTooltip), [UXFont](UXFont).
+> [UXNode](UXNode), [UXList](UXList), [UXImage](UXImage), [UXColor](UXColor), [UXScreen](UXScreen), [UXTooltip](UXTooltip), [UXFont](UXFont), [**Все классы**](API).
 
-[**(API) Полный список**](API)
 
 F.A.Q.
 =====
