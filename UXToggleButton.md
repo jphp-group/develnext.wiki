@@ -9,6 +9,8 @@
 ---
 
 #### Свойства
+- `->`[`selected`](#selected-bool)
+- `->`[`toggleGroup`](#togglegroup-uxtogglegroup)
 - См. у класса родителя [`UXButtonBase`](UXButtonBase).
 
 #### Методы
