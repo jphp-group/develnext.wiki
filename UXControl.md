@@ -1,4 +1,6 @@
-- **class** `UXControl` (`php\gui\UXControl`) **extends** [`UXRegion`](UXRegion).
+- abstract **class** `UXControl` (`php\gui\UXControl`) **extends** [`UXRegion`](UXRegion).
+
+Абстрактый класс компонентов, у которых может быть всплывающая подсказка и контекстное меню.
 
 > Классы наследники:
 
@@ -7,6 +9,9 @@
 ---
 
 #### Свойства
+- `->`[`tooltip`](#tooltip-uxtooltip)
+- `->`[`tooltipText`](#tooltipText)
+- `->`[`contextMenu`](#contextmenu)
 - См. у класса родителя [`UXRegion`](UXRegion).
 
 #### Методы
