@@ -2,4 +2,4 @@
 
 > Классы наследники
 
-[`UXImageArea`](UXImageArea)
+> [`UXImageArea`](UXImageArea)
