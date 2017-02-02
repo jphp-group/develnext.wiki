@@ -9,8 +9,8 @@
 ---
 
 #### Свойства
-- См. у класса родителя [`UXButtonBase`](UXButtonBase).
+- См. у класса родителя [`UXButton`](UXButton).
 
 #### Методы
 - [Конструктор (`new`)](#__construct) `__construct`
-- См. у класса родителя [`UXButtonBase`](UXButtonBase).
+- См. у класса родителя [`UXButton`](UXButton).
