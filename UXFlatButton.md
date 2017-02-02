@@ -9,6 +9,10 @@
 ---
 
 #### Свойства
+- `->`[`color`](#color-uxcolor)
+- `->`[`hoverColor`](#hovercolor-uxcolor)
+- `->`[`clickColor`](#clickcolor-uxcolor)
+- `->`[`borderRadius`](#borderradius-double)
 - См. у класса родителя [`UXButtonBase`](UXButtonBase).
 
 #### Методы
