@@ -30,9 +30,9 @@
 - [Конструктор (`new`)](#__construct) `__construct`
 - `->`[`scrollTo()`](#scrollto)
 - `->`[`edit()`](#edit)
-- `->`[`setCellFactory`](#setcellfactory)
-- `->`[`setDraggableCellFactory`](#setdraggablecellfactory)
-- `->`[`update`](#update)
+- `->`[`setCellFactory()`](#setcellfactory)
+- `->`[`setDraggableCellFactory()`](#setdraggablecellfactory)
+- `->`[`update()`](#update)
 
 ---
 
