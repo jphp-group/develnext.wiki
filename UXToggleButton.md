@@ -18,3 +18,23 @@
 - См. у класса родителя [`UXButtonBase`](UXButtonBase).
 
 ---
+
+## Свойства
+
+### `selected` (bool)
+Выделена ли кнопка или нет, по-умолчанию `false`.
+
+---
+
+### `toggleGroup` (UXToggleGroup)
+Группа переключателей, к которой кнопка принадлежит. Можно добавить несколько кнопок в одну группу, чтобы среди них можно было включить только одну.
+
+```php
+$group = new UXToggleGroup();
+
+$button1 = new UXToggleButton();
+$button1->toggleGroup = $group;
+
+$button2 = new UXToggleButton();
+$button2->toggleGroup = $group;
+```
