@@ -6,11 +6,11 @@
 
 #### Свойства
 
-- [name](#name-string)
-- [family](#family-string)
-- [size](#size-int)
-- [style](#style-string)
-- [lineHeight](#lineHeight-double)
+- [`name`](#name-string)
+- [`family`](#family-string)
+- [`size`](#size-int)
+- [`style`](#style-string)
+- [`lineHeight`](#lineHeight-double)
 
 #### Статичные методы
 - `UXFont ::`[`of()`](#of)
