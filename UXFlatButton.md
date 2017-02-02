@@ -26,12 +26,12 @@
 ### `color` ([UXColor](UXColor))
 Основной цвет кнопки.
 
----
+--
 
 ### `hoverColor` ([UXColor](UXColor))
 Цвет кнопки при наведении курсора на неё.
 
----
+--
 
 ### `clickColor` ([UXColor](UXColor))
 Цвет кнопки при клике на неё.
