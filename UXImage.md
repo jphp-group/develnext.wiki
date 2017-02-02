@@ -8,7 +8,7 @@
 - [progress](#progress-double)
 
 #### Статичные методы
- - `UXImage::`[`ofUrl()`](#ofurl)
+ - `UXImage ::`[`ofUrl()`](#ofurl)
 
 #### Методы
  - [Конструктор](#__construct) `__construct`
