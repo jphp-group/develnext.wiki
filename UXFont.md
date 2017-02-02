@@ -20,7 +20,7 @@
 
 #### Методы
 
-- [Конструктор](#__construct) `__construct`
+- [Конструктор (`new`)](#__construct) `__construct`
 - `->`[`withName()`](#withname)
 - `->`[`withSize()`](#withsize)
 - `->`[`withNameAndSize()`](#withnameandsize)
