@@ -4,7 +4,7 @@ API
 > [UXNode](UXNode), [UXList](UXList), [UXImage](UXImage), [UXColor](UXColor), [UXScreen](UXScreen), [UXTooltip](UXTooltip), [UXFont](UXFont)
 
 **Компоненты**
-- [Кнопка (UXButton)](UXButton)
+> - [Кнопка (UXButton)](UXButton)
  - [Плоская (UXFlatButton)](UXFlatButton)
  - [Переключатель (UXToggleButton)](UXToggleButton)
 - [Список (UXListView)](UXListView)
