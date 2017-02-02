@@ -33,3 +33,16 @@
 - `->`[`setCellFactory`](#setcellfactory)
 - `->`[`setDraggableCellFactory`](#setdraggablecellfactory)
 - `->`[`update`](#update)
+
+---
+
+## Свойства
+
+### `editable` (bool)
+Возможность редактировать элементы списка двойным кликом или вызовом метода [`edit()`](#edit). По-умолчанию `false`.
+
+---
+
+### `editingIndex` (int)
+> Только для чтения.
+Индекс элемента, который в данный момент находится на редактировании.
