@@ -1,7 +1,7 @@
 API
 ===
 
-> [UXNode](UXNode), [UXList](UXList), [UXImage](UXImage), [UXColor](UXColor), [UXScreen](UXScreen), [UXTooltip](UXTooltip), [UXFont](UXFont)
+> [UXNode](UXNode), [UXList](UXList), [UXImage](UXImage), [UXColor](UXColor), [UXScreen](UXScreen), [UXTooltip](UXTooltip), [UXFont](UXFont), [Читать далее](API)
 
 **Компоненты**
 - [Кнопка (UXButton)](UXButton)
