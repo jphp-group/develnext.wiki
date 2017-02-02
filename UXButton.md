@@ -14,3 +14,17 @@
 #### Методы
 - [Конструктор (`new`)](#__construct) `__construct`
 - См. у класса родителя [`UXButtonBase`](UXButtonBase).
+
+---
+
+## Методы
+
+### `__construct()`
+```php
+__construct([string $text = ''])
+```
+Конструктор кнопки.
+
+```php
+$button = new UXButton('Привет, Мир!');
+```
