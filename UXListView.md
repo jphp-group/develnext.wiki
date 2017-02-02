@@ -173,7 +173,7 @@ $listView->setCellFactory(function (UXListCell $cell, $item) {
 
 ---
 
-### `setDraggableCellFactory`
+### `setDraggableCellFactory()`
 ```php
 setDraggableCellFactory(callable $handler, callable $dragDoneHandler)
 ```
