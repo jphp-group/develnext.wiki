@@ -13,11 +13,11 @@
 - [lineHeight](#lineHeight-double)
 
 #### Статичные методы
-- ::[of()](#of)
-- ::[load()](#load)
-- ::[getDefault()](#getdefault)
-- ::[getFontNames()](#getfontnames)
-- ::[getFamilies()](#getfamilies)
+- `UXFont::`[of()](#of)
+- `UXFont::`[load()](#load)
+- `UXFont::`[getDefault()](#getdefault)
+- `UXFont::`[getFontNames()](#getfontnames)
+- `UXFont::`[getFamilies()](#getfamilies)
 
 #### Методы
 
