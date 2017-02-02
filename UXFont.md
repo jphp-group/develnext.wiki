@@ -13,11 +13,11 @@
 - [lineHeight](#lineHeight-double)
 
 #### Статичные методы
-- [of()](#of)
-- [load()](#load)
-- [getDefault()](#getdefault)
-- [getFontNames()](#getfontnames)
-- [getFamilies()](#getfamilies)
+- ::[of()](#of)
+- ::[load()](#load)
+- ::[getDefault()](#getdefault)
+- ::[getFontNames()](#getfontnames)
+- ::[getFamilies()](#getfamilies)
 
 #### Методы
 
