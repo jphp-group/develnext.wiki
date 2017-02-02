@@ -21,7 +21,7 @@
 - `->`[`focusedItem`](#focuseditem-mixed)
 
 #### Методы
-
+- [Конструктор (`new`)](#__construct) `__construct`
 - `->`[`scrollTo()`](#scrollto)
 - `->`[`edit()`](#edit)
 - `->`[`setCellFactory`](#setcellfactory)
