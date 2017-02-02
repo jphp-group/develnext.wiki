@@ -5,7 +5,6 @@
 > Изображение компонента:
 
 > ![image](https://cloud.githubusercontent.com/assets/1113915/22548733/f102a79e-e958-11e6-8c69-a59221f9ffe6.png)
-
 > ![image](https://cloud.githubusercontent.com/assets/1113915/22548679/b09d9cae-e958-11e6-8914-adee0cf8c2e3.png)
 
 ---
