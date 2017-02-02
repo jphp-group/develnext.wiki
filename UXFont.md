@@ -22,11 +22,11 @@
 #### Методы
 
 - [Конструктор](#__construct) `__construct`
-- [withName()](#withname)
-- [withSize()](#withsize)
-- [withNameAndSize()](#withnameandsize)
-- [withBold()](#withbold)
-- [withThin()](#withthin)
-- [withItalic()](#withitalic)
-- [withRegular()](#withregular)
-- [calculateTextWidth()](#calculatetextwidth)
+- `->`[`withName()`](#withname)
+- `->`[`withSize()`](#withsize)
+- `->`[`withNameAndSize()`](#withnameandsize)
+- `->`[`withBold()`](#withbold)
+- `->`[`withThin()`](#withthin)
+- `->`[`withItalic()`](#withitalic)
+- `->`[`withRegular()`](#withregular)
+- `->`[`calculateTextWidth()`](#calculatetextwidth)
