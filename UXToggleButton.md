@@ -1,4 +1,4 @@
-- **class** <img src="https://cloud.githubusercontent.com/assets/1113915/22552153/c51aa54a-e968-11e6-9157-4153014038fd.png" align="top" /> `UXToggleButton` (`php\gui\UXToggleButton`) **extends** [`UXButtonBase`](UXButtonBase).
+- **class** <img src="https://cloud.githubusercontent.com/assets/1113915/22553003/30707f10-e96c-11e6-8912-5b2195295490.png" align="top" /> `UXToggleButton` (`php\gui\UXToggleButton`) **extends** [`UXButtonBase`](UXButtonBase).
 
 Класс компонента для отображения кнопок-переключателей.
 
