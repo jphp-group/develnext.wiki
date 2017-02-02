@@ -6,7 +6,7 @@ API
 **Компоненты**
 > - [Кнопка (UXButton)](UXButton)
 - [Плоская (UXFlatButton)](UXFlatButton)
-- [Текст] (UXLabel)](UXLabel)
+- [Текст (UXLabel)](UXLabel)
 - [Ссылка (UXHyperlink)](UXHyperlink)
 - [Поле ввода (UXTextField)](UXTextField)
 - [Список (UXListView)](UXListView)
