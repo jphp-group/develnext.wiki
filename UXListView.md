@@ -180,9 +180,9 @@ setDraggableCellFactory(callable $handler, callable $dragDoneHandler)
 где:
 ```php
 // $handler 
-function (UXListCell $cell, $item)
+function (UXListCell $cell, $item) {}
 
 // $dragDoneHandler
-function (UXDragEvent $e, UXListView $view)
+function (UXDragEvent $e, UXListView $view) {}
 ```
 Определяет то, как будет выглядеть процедура drag-n-drop для списка.
