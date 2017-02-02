@@ -8,25 +8,25 @@
 - и др...
 
 #### Свойства
- - [count](#count-int)
+ - `->`[`count`](#count-int)
 
 #### Методы
-- [Конструктор](#__construct) `__construct`
+- [Конструктор (`new`)](#__construct) `__construct`
 - Системные
- - [count()](#count)
- - [indexOf()](#indexof)
- - [has()](#has)
- - [add()](#add)
- - [addAll()](#addall)
- - [insert()](#insert)
- - [insertAll()](#insertall)
- - [replace()](#replace)
- - [setAll()](#setAll)
- - [remove()](#remove)
- - [removeByIndex()](#removebyindex)
- - [clear()](#clear)
- - [last()](#last)
- - [addListener()](#addlistener)
+ - `->`[`count()`](#count)
+ - `->`[`indexOf()`](#indexof)
+ - `->`[`has()`](#has)
+ - `->`[`add()`](#add)
+ - `->`[`addAll()`](#addall)
+ - `->`[`insert()`](#insert)
+ - `->`[`insertAll()`](#insertall)
+ - `->`[`replace()`](#replace)
+ - `->`[`setAll()`](#setAll)
+ - `->`[`remove()`](#remove)
+ - `->`[`removeByIndex()`](#removebyindex)
+ - `->`[`clear()`](#clear)
+ - `->`[`last()`](#last)
+ - `->`[`addListener()`](#addlistener)
 
 ---
 
