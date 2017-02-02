@@ -1,5 +1,1 @@
-- **class** `UXImageArea` (`php\gui\UXImageArea`) **extends** [`UXCanvas`](UXCanvas).
-
-> Классы наследники:
-
-> [`UXImageArea`](UXImageArea)
+- **class** `UXImageView` (`php\gui\UXImageView`) **extends** [`UXNode`](UXNode).
