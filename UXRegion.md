@@ -1,5 +1,7 @@
 - **class** `UXRegion` (`php\gui\layout\UXRegion`) **extends** [`UXParent`](UXParent).
 
+Абстрактный класс всех визуальных компонентов, имеющих минимальные и максимальные размеры, отступы и цвет фона.
+
 > Классы наследники:
 
 > [`UXControl`](UXControl)
