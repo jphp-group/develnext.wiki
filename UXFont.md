@@ -72,3 +72,31 @@ of(string $family, int $size, $fontWeight = 'THIN', bool $italic = false): UXFon
 ```php
 $font = UXFont::of('Tahoma', 16, 'BOLD', true); // Tahoma 16, жирный + наклонный.
 ```
+
+---
+
+### `load()`
+```php
+load(Stream $stream, int $size): UXFont
+```
+Загружает шрифт из потока (это может быть и файл) под определенным размером `$size`.
+
+```php
+$font = UXFont::load(Stream::of('res://fonts/Consolas.ttf'), 16); // загружает шрифт из ресурсов src/fonts/Consolas.ttf.
+```
+
+---
+
+### `getDefault()`
+```php
+getDefault(): UXFont
+```
+Возвращает шрифт системы по-умолчанию.
+
+---
+
+### `getFontNames()`
+```php
+getFontNames(string $family): array
+```
+Возвращает массив названий семейства шрифтов `$family`.
