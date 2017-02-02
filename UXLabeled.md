@@ -79,4 +79,4 @@
 ---
 
 ### `font` ([UXFont](UXFont))
-Шрифт текста компонента. По-умолчанию используется системный шрифт [`UXFont::getDefault()`](UXFont#getdefault).
+Шрифт текста компонента. По-умолчанию системный шрифт [`UXFont::getDefault()`](UXFont#getdefault).
