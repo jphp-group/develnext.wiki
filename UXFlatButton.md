@@ -4,7 +4,7 @@
 
 > Изображение компонента:
 
-> ![image](https://cloud.githubusercontent.com/assets/1113915/22550278/5cfa9a68-e960-11e6-9aa7-65eab286db91.png)
+> ![image](https://cloud.githubusercontent.com/assets/1113915/22552238/1ad0109c-e969-11e6-9083-1493cd4a3e01.png)
 
 ---
 
