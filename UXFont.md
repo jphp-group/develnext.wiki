@@ -100,3 +100,11 @@ getDefault(): UXFont
 getFontNames(string $family): array
 ```
 Возвращает массив названий семейства шрифтов `$family`.
+
+---
+
+### `getFamilies()`
+```php
+getFamilies(): array
+```
+Возвращает список все доступных шрифтов в системе в виде массива строк.
