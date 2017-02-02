@@ -5,7 +5,6 @@
 ---
 
 #### Свойства
-
 - `->`[`name`](#name-string)
 - `->`[`family`](#family-string)
 - `->`[`size`](#size-int)
