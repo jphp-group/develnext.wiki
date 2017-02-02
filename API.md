@@ -11,5 +11,5 @@
 - [UXFont](UXFont) - шрифт. 
 
 #### GUI Компоненты
-- <img src="https://cloud.githubusercontent.com/assets/1113915/22550060/51eff8da-e95f-11e6-938b-ea2deb34aa2b.png" align="bottom" />
+- <img src="https://cloud.githubusercontent.com/assets/1113915/22550060/51eff8da-e95f-11e6-938b-ea2deb34aa2b.png" align="top" />
  [UXListView](UXListView) - список.
