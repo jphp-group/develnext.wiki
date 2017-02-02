@@ -7,6 +7,9 @@
 - [height](#height-double)
 - [progress](#progress-double)
 
+#### Статичные методы
+ - `UXImage`::[ofUrl()](#ofurl)
+
 #### Методы
  - [Конструктор](#__construct) `__construct`
  - [getPixelColor()](#getpixelcolor)
@@ -15,9 +18,6 @@
  - [isError()](#iserror)
  - [isBackgroundLoading()](#isbackgroundloading)
  - [save()](#save)
-
-#### Статичные методы
- - [ofUrl()](#ofurl)
 
 ---
 
