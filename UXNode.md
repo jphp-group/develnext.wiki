@@ -1,7 +1,8 @@
 - **class** `UXnode` (`php\gui\UXNode`)
 
-> Классы наследники
-- [`UXParent`](UXParent), [`UXCanvas`](UXCanvas), [`UXImageView`](UXImageView)
+> Классы наследники:
+
+> [`UXParent`](UXParent), [`UXCanvas`](UXCanvas), [`UXImageView`](UXImageView)
 
 Базовый класс для всех визуальных компонентов в DevelNext. От этого класса наследуются кнопки, тексты, списки и все остальное. Это означает, что все визуальные компоненты имеют методы и свойства описанные ниже!
 
