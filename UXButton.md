@@ -1,0 +1,8 @@
+- **class** <img src="https://cloud.githubusercontent.com/assets/1113915/22550186/fbd17720-e95f-11e6-8786-eb48ef061916.png" align="top" /> `UXButton` (`php\gui\UXButton`) **extends** [`UXButtonBase`](UXButtonBase).
+
+Класс компонента для отображений кнопок.
+
+> Изображение компонента:
+
+> ![image](https://cloud.githubusercontent.com/assets/1113915/22550278/5cfa9a68-e960-11e6-9aa7-65eab286db91.png)
+
