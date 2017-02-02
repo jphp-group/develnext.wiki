@@ -5,7 +5,7 @@ API
 
 **Компоненты**
 
-> [UXListView](UXListView)
+> [Список (UXListView)](UXListView)
 
 F.A.Q.
 =====
