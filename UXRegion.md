@@ -15,7 +15,7 @@
 - `->`[`minHeight`](#minheight-double)
 - `->`[`maxWidth`](#maxwidth-double)
 - `->`[`maxHeight`](#maxheight-double)
-- `->`[`padding`](#padding-double-array)
+- `->`[`padding`](#padding-double--array)
 - `->`[`paddingLeft`](#paddingleft-double)
 - `->`[`paddingRight`](#paddingright-double)
 - `->`[`paddingTop`](#paddingtop-double)
