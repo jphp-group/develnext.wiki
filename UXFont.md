@@ -9,7 +9,7 @@
 - `->`[`family`](#family-string)
 - `->`[`size`](#size-int)
 - `->`[`style`](#style-string)
-- `->`[`lineHeight`](#lineHeight-double)
+- `->`[`lineHeight`](#lineheight-double)
 
 #### Статичные методы
 - `UXFont ::`[`of()`](#of)
