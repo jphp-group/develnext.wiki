@@ -7,3 +7,24 @@
 > ![image](https://cloud.githubusercontent.com/assets/1113915/22618557/ac634d7a-eaf0-11e6-815d-ceaf89a07515.png)
 
 ---
+
+#### Свойства
+- `->`[`labelFor`](#labelfor-uxnode)
+- `->`['autosize`](#autosize-bool)
+- См. у класса родителя [`UXLabeled`](UXLabeled).
+
+#### Методы
+- [Конструктор (`new`)](#__construct) `__construct`
+- См. у класса родителя [`UXLabeled`](UXLabeled).
+
+---
+
+## Свойства
+
+### `labelFor` ([UXNode](UXNode))
+Привязка текста к определенному визуальному компоненту интерфейса. По-умолчанию `null`.
+
+---
+
+### `autosize` (bool)
+Авторазмер текста, если включен, то ширина и высота компонента будут рассчитываться в зависимости от [текста](UXLabeled#text-string) компонента.
