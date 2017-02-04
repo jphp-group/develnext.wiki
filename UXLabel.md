@@ -28,3 +28,17 @@
 
 ### `autosize` (bool)
 Авторазмер текста, если включен, то ширина и высота компонента будут рассчитываться в зависимости от [текста](UXLabeled#text-string) компонента.
+
+---
+
+## Методы
+
+### `_construct`
+```php
+__construct([$text = '', UXNode $graphic = null]) {}
+```
+Конструктор класса UXLabel.
+```php
+$icon = new UXImageView(new UXImage('path/to/image.png'));
+$label = new UXLabel('Текст компонента', $icon);
+```
