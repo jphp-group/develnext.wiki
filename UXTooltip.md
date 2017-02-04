@@ -84,7 +84,8 @@ of($text[, UXNode $graphic])
 Метод-конструктор подсказки с текстом и иконкой, иконка необязательный аргумент.
 
 ```php
-$tooltip = UXTooltip::of('Моя подсказка', new UXImageView(new UXImage('path/to/file.png')));
+$icon = new UXImageView(new UXImage('path/to/file.png'));
+$tooltip = UXTooltip::of('Моя подсказка', $icon);
 ```
 
 ---
