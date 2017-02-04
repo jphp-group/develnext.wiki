@@ -12,7 +12,7 @@
 
 #### GUI Компоненты
 - [UXNode](UXNode) - базовый класс всех gui компонентов.
- > - [UXParent](UXParent) > [UXRegion](UXRegion) > [UXControl](UXControl)
+ - [UXParent](UXParent) > [UXRegion](UXRegion) > [UXControl](UXControl)
 - <img align=top src=https://cloud.githubusercontent.com/assets/1113915/22550186/fbd17720-e95f-11e6-8786-eb48ef061916.png> [UXButton](UXButton) - обычная кнопка.
 - <img align=top src=https://cloud.githubusercontent.com/assets/1113915/22552153/c51aa54a-e968-11e6-9157-4153014038fd.png> [UXFlatButton](UXFlatButton) - плоская кнопка.
 - <img align=top src=https://cloud.githubusercontent.com/assets/1113915/22553003/30707f10-e96c-11e6-8912-5b2195295490.png> [UXToggleButton](UXToggleButton) - кнопка-переключатель.
