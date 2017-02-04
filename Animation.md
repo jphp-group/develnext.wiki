@@ -116,6 +116,8 @@ Animation::scaleTo($button, 3000, 0.5, function () {
 ```php
 stopScale(UXNode $object)
 ```
+> Метод появился в DevelNext 16 RC-2.
+
 Метод прерывает анимация масштабирования (см. [`scaleTo()`](#scaleto) метод). Необходимо передать один параметр, это сам объект анимации - визуальный компонент [UXNode](UXNode).
 
 ```php
