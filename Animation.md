@@ -121,3 +121,12 @@ stopScale(UXNode $object)
 ```php
 Animation::stopScale($button);
 ```
+
+---
+
+### `moveTo()`
+```php
+moveTo(UXNode|UXWindow $object, int $duration, double $x, double $y, callable $callback = null)
+```
+Метод плавно перемещает объект к точке `$x, $y` за отведенное время анимации `$duration`, которое указывается в мл. секундах (1 сек. = 1000 мл.сек.). Объектом анимации `$object` может быть любой визуальный компонент [UXNode](UXNode) или окно [UXWindow](UXWindow).
+
