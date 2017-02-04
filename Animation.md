@@ -25,6 +25,6 @@
 
 ### `fadeTo()`
 ```php
-fadeTo(UXNode | UXWindow $object, int $duration, double $value, callable $callback = null)
+fadeTo(UXNode|UXWindow $object, int $duration, double $value, callable $callback = null)
 ```
 Анимирует уровень прозрачности объекта, объектом может быть любой визуальный компонент [UXNode](UXNode) или окно [UXWindow](UXWindow).
