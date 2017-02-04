@@ -10,7 +10,7 @@
 
 #### Свойства
 - `->`[`labelFor`](#labelfor-uxnode)
-- `->`['autosize`](#autosize-bool)
+- `->`[`autosize`](#autosize-bool)
 - См. у класса родителя [`UXLabeled`](UXLabeled).
 
 #### Методы
