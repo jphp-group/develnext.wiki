@@ -15,6 +15,9 @@
 - [UXTooltip](UXTooltip) - всплывающая подсказка.
 - [UXFont](UXFont) - шрифт. 
 
+#### Вспомогательные
+- [Score](UXScore) - класс для реализации системы счета, в основном в играх.
+
 #### GUI Компоненты
 - [UXNode](UXNode) - базовый класс всех gui компонентов.
  - [UXParent](UXParent) > [UXRegion](UXRegion) > [UXControl](UXControl)
