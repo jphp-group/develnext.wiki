@@ -109,3 +109,9 @@ Animation::scaleTo($button, 3000, 0.5, function () {
     alert('Анимация окончена.');
 });
 ```
+
+### `stopScale()`
+```php
+stopScale(UXNode $object)
+```
+Метод прерывает анимация масштабирования (см. [`scaleTo()`](#scaleto) метод). Необходимо передать один параметр, это сам объект анимации - визуальный компонент [UXNode](UXNode).
