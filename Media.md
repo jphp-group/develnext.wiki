@@ -9,5 +9,9 @@
 #### Статичные методы
 
 - `Media ::`[`open()`](#open)
+- `Media ::`[`isStatus()`](#isstatus)
+- `Media ::`[`stop()`](#stop)
+- `Media ::`[`pause()`](#pause)
+- `Media ::`[`play()`](#play)
 
 ---
