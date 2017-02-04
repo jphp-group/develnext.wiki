@@ -138,3 +138,15 @@ moveTo(UXNode|UXWindow $object, int $duration, double $x, double $y, callable $c
 // переместить объект к точке X:100, Y:100 за 3 секунды.
 Animation::moveTo($button, 3000, 100, 100);
 ```
+
+---
+
+### `stopMove()`
+```php
+stopMove(UXNode|UXWindow $object)
+```
+Останавливает анимацию перемещения или смещения объекта, см. методы [`moveTo()`](#moveto) и [`displace()`](#displace).
+
+```php
+Animation::stopMove($button);
+```
