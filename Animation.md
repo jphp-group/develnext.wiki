@@ -150,3 +150,16 @@ stopMove(UXNode|UXWindow $object)
 ```php
 Animation::stopMove($button);
 ```
+
+---
+
+### `displace()`
+```php
+displace(UXNode|UXWindow $object, int $duration, double $offsetX, double $offsetY, callable $callback = null)
+```
+Смещает объект по оси X, Y от начальной позиции. Метод аналогичен [`moveTo()`](#moveto), только вместо абсолютной точки использует параметры смещения. 
+
+```php
+// сместить объект за 3 секунды, по x на 100 пикселей вправо, по y на 300 пикселей вверх.
+Animation::displace($button, 3000, 100, -300);
+```
