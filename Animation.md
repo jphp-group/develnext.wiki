@@ -110,6 +110,8 @@ Animation::scaleTo($button, 3000, 0.5, function () {
 });
 ```
 
+---
+
 ### `stopScale()`
 ```php
 stopScale(UXNode $object)
