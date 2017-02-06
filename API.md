@@ -8,7 +8,10 @@
 ---
 
 #### PHP
-- [str](str), [arr](arr), [bin](bin), [reflect](reflect)
+- [str](str) - работа со строками.
+- [arr](arr) - работа с массивами и списками.
+- [bin](bin) - для бинарных данных.
+- [reflect](reflect) - рефлексия.
 
 #### Системные
 - [UXList](UXList) - список значений.
