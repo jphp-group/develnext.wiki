@@ -56,4 +56,6 @@ $search = 'родилась';
 $string = 'В лесу родилась ёлочка';
 
 $pos = str::pos($string, $search);
+
+alert('Позиция = ' . $pos);
 ```
