@@ -42,3 +42,5 @@
 - `str :: `[`uuid()`](#uuid)
 - `str :: `[`hash()`](#hash)
 - `str :: `[`lines()`](#lines)
+
+---
