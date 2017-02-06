@@ -1,4 +1,7 @@
 - **class** `UXColor` (`php\gui\paint\UXColor`)
+```php
+use php\gui\paint\UXColor;
+```
 
 Класс объектов, отвечающих за представление цвета в движке DevelNext. Обычно это цвет с поддержкой альфа-прозрачности - ARGB:
 - `alpha, red, gree, blue` (`альфа, красный, зеленый, синий`).
