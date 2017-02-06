@@ -1,11 +1,11 @@
+[PHP API](PHP API)
+===
+> Описание стандартных классов и функций в php и jphp.
+
 [API](API)
 ===
 
 > [UXNode](UXNode), [UXList](UXList), [UXImage](UXImage), [UXColor](UXColor), [UXScreen](UXScreen), [UXTooltip](UXTooltip), [UXFont](UXFont), [**Все классы**](API).
-
-[PHP API](PHP API)
-===
-> Описание стандартных классов и функций в php и jphp.
 
 F.A.Q.
 =====
