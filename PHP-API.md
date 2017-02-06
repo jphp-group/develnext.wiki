@@ -25,9 +25,9 @@
  - [MiscStream](MiscStream)
 
 #### Многопоточность (multithreading)
-- [Thread](Thread)
-- [ThreadPool](ThreadPool)
-- [ThreadGroup](ThreadGroup)
+- [Thread](Thread) - поток выполнения кода.
+- [ThreadPool](ThreadPool) - пул потоков.
+- [ThreadGroup](ThreadGroup) - группа потоков.
 - [Shared](Shared)
 - [SharedMemory](SharedMemory)
  - [SharedValue](SharedValue)
