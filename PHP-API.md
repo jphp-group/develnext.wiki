@@ -17,12 +17,12 @@
 #### Файлы, IO, потоки данных.
 - [fs](fs) - утилитный класс для работы с файловой системой.
 - [File](File) - файл или директория.
-- [Stream](Stream) - базовый класс IO.
- - [FileStream](FileStream)
- - [ResourceStream](ResourceStream)
- - [MemoryStream](MemoryStream)
- - [NetStream](NetStream)
- - [MiscStream](MiscStream)
+- [Stream](Stream) - базовый класс IO, поток данных.
+ - [FileStream](FileStream) - файловый поток данных.
+ - [ResourceStream](ResourceStream) - ресурсный поток данных.
+ - [MemoryStream](MemoryStream) - RAM поток данных.
+ - [NetStream](NetStream) - HTTP, HTTPS, FTP поток данных.
+ - [MiscStream](MiscStream) - stdout, stdin и т.п. 
 
 #### Многопоточность (multithreading)
 - [Thread](Thread) - поток выполнения кода.
