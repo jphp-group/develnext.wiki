@@ -7,6 +7,9 @@
 
 ---
 
+#### PHP
+- [str](str), [arr](arr), [bin](bin), [reflect](reflect)
+
 #### Системные
 - [UXList](UXList) - список значений.
 - [UXImage](UXImage) - изображение, картинка.
