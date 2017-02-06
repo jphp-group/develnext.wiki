@@ -1,4 +1,7 @@
 - **class** <img src="https://cloud.githubusercontent.com/assets/1113915/22618547/46438f0a-eaf0-11e6-8e88-689f576cb5b6.png" align="top" /> `UXLabel` (`php\gui\UXLabel`) **extends** [`UXLabeled`](UXLabeled).
+```php
+use php\gui\UXLabel;
+```
 
 Класс компонента для отображения обычных текстов, без форматирования, с возможностью выбрать шрифт и иконку для текста. У класса есть потомок `UXLabelEx`, который добавляет функцию авторазмера.
 
