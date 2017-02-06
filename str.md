@@ -47,7 +47,7 @@
 
 ### `pos()`
 ```php
-pos(string $string, string $search, int $fromIndex = 0): int
+str::pos(string $string, string $search, int $fromIndex = 0): int
 ```
 Метод ищет подстроку `$search` в строке `$string` и возвращает её позицию (начиная с нуля). Если ничего не было найдено, метод вернет `-1`. Метод учитывает регистр символов!
 
