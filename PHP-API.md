@@ -10,13 +10,13 @@
 - [reflect](reflect) - работа с рефлексией, данные о типах.
 
 #### Время и дата
-- [Time](Time)
-- [TimeZone](TimeZone)
-- [TimeFormat](TimeFormat)
+- [Time](Time) - класс для времени и даты.
+- [TimeZone](TimeZone) - временная зона.
+- [TimeFormat](TimeFormat) - форматирование и парсинг даты и времени.
 
 #### Файлы, IO, потоки данных.
 - [fs](fs) - утилитный класс для работы с файловой системой.
-- [File](File)
+- [File](File) - файл или директория.
 - [Stream](Stream) - базовый класс IO.
  - [FileStream](FileStream)
  - [ResourceStream](ResourceStream)
