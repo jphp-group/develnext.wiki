@@ -2,6 +2,10 @@
 - наследует класс [`UXPopupWindow`](UXPopupWindow) (`php\gui\UXPopupWindow`)
  - все его методы и свойства
 
+```php
+use php\gui\UXTooltip;
+```
+
 Класс для создания всплывающих подсказок с текстом и графикой.
 
 ---
