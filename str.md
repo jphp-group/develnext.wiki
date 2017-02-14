@@ -273,3 +273,17 @@ $string = 'develnext';
 $newString = str::replace($string, 'next', 'studio');
 alert($newString); // выведет 'develstudio'.
 ```
+
+---
+
+### `repeat()`
+```php
+str::repeat(string $string, int $amount): string
+```
+Формирует с помощью `$amount` повторений новую строку из `$string`.
+
+```php
+$string = 'hello!';
+
+alert(str::repeat($string, 3)); // выведет hello!hello!hello!
+```
