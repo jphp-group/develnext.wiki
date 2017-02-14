@@ -510,3 +510,39 @@ alert($string); // выведет 'Привет, Мир, это я, твоя С�
 str::uuid(string $value = null): string
 ```
 Возвращает случайный UUID идентификатор или от строки `$value`. UUID это строка примерно такого вида: `123e4567-e89b-12d3-a456-426655440000`, см. подробнее здесь: [https://ru.wikipedia.org/wiki/UUID](https://ru.wikipedia.org/wiki/UUID).
+
+---
+
+### `hash()`
+```php
+str::hash(string $string, string $algorithm = 'SHA-1'): string
+```
+Возвращает хеш строки `$string`, по-умолчанию SHA-1. Алгоритм можно менять через аргумент `$algorightm`.
+
+```php
+$sha1 = str::hash('develnext');
+$md5 = str::hash('develnext', 'MD5');
+$md2 = str::hash('develnext', 'MD2');
+$sha256 = str::hash('develnext', 'SHA-256');
+$sha512 = str::hash('develnext', 'SHA-512');
+```
+
+---
+
+### `lines()`
+```php
+str::lines(string $string, bool $removeEmpty = false): array
+```
+Разбивает строку `$string` с помощью символа разделителя "перехода на новую строку" `\r` и `\n`. 
+
+```php
+$string = "Строка\nНовая строка\nЕще новая строка";
+
+print_r(str::lines($string));
+/*
+Выведет:
+array (
+    "Строка", "Новая строка", "Еще новая строка"
+)
+*/
+```
