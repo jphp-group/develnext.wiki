@@ -23,6 +23,9 @@ use php\lib\str;
  - `str :: `[`equalsIgnoreCase()`](#equalsignorecase)
  - `str :: `[`startsWith()`](#startswith)
  - `str :: `[`endsWith()`](#endswith)
+ - `str :: `[`isNumber()`](#isnumber)
+ - `str :: `[`isLower()`](#islower)
+ - `str :: `[`isUpper()`](#isupper)
 
 - **Преобразование строк**
  - `str :: `[`sub()`](#sub)
@@ -43,9 +46,6 @@ use php\lib\str;
  - `str :: `[`join()`](#join)
  - `str :: `[`encode()`](#encode)
  - `str :: `[`decode()`](#decode)
- - `str :: `[`isNumber()`](#isnumber)
- - `str :: `[`isLower()`](#islower)
- - `str :: `[`isUpper()`](#isupper)
  - `str :: `[`format()`](#format)
  - `str :: `[`uuid()`](#uuid)
  - `str :: `[`hash()`](#hash)
