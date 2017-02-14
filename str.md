@@ -126,3 +126,25 @@ str::compare(string $string1, string $string2): int
 - `0` - означает, что строки равны.
 - `больше 0` - строка `$string1` больше `$string2`.
 - `меньше 0` - строка `$string1` меньше `$string2`.
+
+---
+
+### `compareIgnoreCase()`
+```php
+str::compareIgnoreCase(string $string1, string $string2): int
+```
+Сравнивает две строки и возвращает результат в виде числа. Метод идентичен [`compare()`](#compare), за исключением того, что он при сравнении игнорирует регистр символов сравниваемых строк.
+
+---
+
+### `equalsIgnoreCase()`
+```php
+str::equalsIgnoreCase(string $string1, string $string2): bool
+```
+Возвращает `true` если две строки равны друг другу без учета регистра символов.
+```php
+if (str::equalsIgnoreCase('ПРИВЕТ', 'привет')) {
+   alert('ПРИВЕТ == привет, без учета регистра символов');
+}
+```
+> См. также [`compareIgnoreCase()`](#compareignorecase).
