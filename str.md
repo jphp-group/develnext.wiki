@@ -471,3 +471,34 @@ $array = ['car', 'air', 'hotel'];
 // выведет 'car--air--hotel'
 print_r(str::join($array, '--'));
 ```
+
+---
+
+### `encode()`
+```php
+str::encode(string $string, string $charset): string
+```
+Кодирует строку `$string` в нужную кодировку `$charset`, на выходе обычно получается бинарная строка. Выходит, что метод кодирует строку из родной кодировки jphp для строк в другую. `$charset` может быть `windows-1251` или любое другое название кодировки.
+
+----
+
+### `decode()`
+```php
+str::decode(string $string, string $charset): string
+```
+Декодирует бинарную строку `$string` из кодировки `$charset` в родную кодировку строк в jphp. 
+
+---
+
+### `format()`
+```php
+str::format(string $format, ...$args): string
+```
+Форматирует строку в формате `$format` с аргументами `$args`.
+
+```php
+$format = 'Привет, %s, это я, твоя %s';
+
+$string = str::format($format, 'Мир', 'Судьба');
+alert($string); // выведет 'Привет, Мир, это я, твоя Судьба'
+```
