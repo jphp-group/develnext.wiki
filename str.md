@@ -258,3 +258,18 @@ $len = str::length($string);
 
 alert("Число символов в названии develnext = $len");
 ```
+
+---
+
+### `replace()`
+```php
+str::replace(string $string, string $target, string $replacement): string
+```
+Возвращает строку из `$string`, в которой были заменены все вхождения строки `$target` на строку `$replacement`.
+
+```php
+$string = 'develnext';
+
+$newString = str::replace($string, 'next', 'studio');
+alert($newString); // выведет 'develstudio'.
+```
