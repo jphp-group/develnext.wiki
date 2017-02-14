@@ -494,7 +494,7 @@ str::decode(string $string, string $charset): string
 ```php
 str::format(string $format, ...$args): string
 ```
-Форматирует строку в формате `$format` с аргументами `$args`.
+Форматирует строку в формате `$format` с аргументами `$args`. В формате можно указать переданные аргументы через специальное выражение `%s`.
 
 ```php
 $format = 'Привет, %s, это я, твоя %s';
