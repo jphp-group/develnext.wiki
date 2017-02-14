@@ -148,3 +148,38 @@ if (str::equalsIgnoreCase('ПРИВЕТ', 'привет')) {
 }
 ```
 > См. также [`compareIgnoreCase()`](#compareignorecase).
+
+---
+
+### `startsWith()`
+```php
+str::startsWith(string $string, string $prefix, int $offset = 0): bool
+```
+Возвращает `true` если строка `$string` начинается с префикс-строки `$prefix`. Можно указать, с какого символа по счету проверять префикс через третий аргумент `$offset` (индексация идет с нуля).
+
+```php
+$string = 'gamedev';
+
+if (str::startsWith($string, 'game')) {
+    alert('Строка начинается со слова game');
+}
+```
+> См. также [`endsWith()`](#endswith).
+
+---
+
+### `endsWith()`
+```php
+str::endsWith(string $string, string $suffix): bool
+```
+Возвращает `true` если строка `$string` оканчивается суффикс-строкой `$suffix`. 
+
+```php
+$string = 'file.mp3';
+
+if (str::endsWith($string, '.mp3')) {
+    alert('Строка оканчивается на ".mp3"');
+}
+```
+
+> См. также [`startsWith()`](#startswith).
