@@ -242,3 +242,19 @@ $string = 'gameDev';
 alert(str::lowerFirst($string)); // выведет 'GameDev'.
 ```
 > См. также [`lowerFirst()`](#lowerfirst).
+
+---
+
+### `length()`
+```php
+str::length(string $string): int
+```
+Возвращает длину строки, т.е. количество символов внутри строки.
+
+```php
+$string = 'develnext';
+
+$len = str::length($string);
+
+alert("Число символов в названии develnext = $len");
+```
