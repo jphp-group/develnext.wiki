@@ -191,6 +191,39 @@ if (str::endsWith($string, '.mp3')) {
 
 ---
 
+### `isNumber()`
+```php
+str::isNumber(string $string, string $bigNumbers = true): bool
+```
+Возвращает `true` если строка `$string` является целым числом. `$bigNumbers` по-умолчанию `true`, что означает, что функция будет возвращать `true` даже для бесконечно больших строковых чисел, с которым невозможно простым путем совершать математические операции в php.
+
+```php
+var_dump(str::isNumber('3784798738304908048498498')); // выведет true.
+var_dump(str::isNumber('39874dhfj')); // выведет false.
+var_dump(str::isNumber('00304')); // выведет true.
+var_dump(str::isNumber('3389e4')); // выведет false.
+var_dump(str::isNumber('3.49')); // выведет false.
+var_dump(str::isNumber('23  ')); // выведет false.
+```
+
+---
+
+### `isLower()`
+```php
+str::isLower(string $string): bool
+```
+Возвращает `true` если все символы в строке `$string` в нижнем регистре.
+
+---
+
+### `isUpper`
+```php
+str::isUpper(string $string): bool
+```
+Возвращает `true` если все символы в строке `$string` в верхнем регистре.
+
+---
+
 ### `contains()`
 ```php
 str::contains(string $string, string $search): bool
