@@ -105,7 +105,7 @@ str::lastPosIgnoreCase(string $string, string $search, int $fromIndex = null): i
 
 ### `sub()`
 ```php
-str::sub(string $string, int $beginIndex, int $endIndex = null)
+str::sub(string $string, int $beginIndex, int $endIndex = null): string
 ```
 Метод возвращает подстроки из строки `$string` начиная с `$beginIndex` по счету символа (включительно) и до `$endIndex` символа (не включительно). Параметр `$endIndex` не обязательный, если его не передать, то подстрока будет скопирована до конца строки `$string`. Индексация символов начинается с нуля.
 
@@ -115,3 +115,14 @@ $string = 'Hello World';
 alert(str::sub($string, 6)); // выведет World, W - 6 символ.
 alert(str::sub($string, 6, 9)); // выведет Wor, l - 9 символ.
 ```
+
+---
+
+### `compare()`
+```php
+str::compare(string $string1, string $string2): int
+```
+Сравнивает две строки и возвращает результат в виде числа, где:
+- `0` - означает, что строки равны.
+- `больше 0` - строка `$string1` больше `$string2`.
+- `меньше 0` - строка `$string1` меньше `$string2`.
