@@ -191,6 +191,37 @@ if (str::endsWith($string, '.mp3')) {
 
 ---
 
+### `contains()`
+```php
+str::contains(string $string, string $search): bool
+```
+Осуществляет поиск подстроки `$search` в строке `$string` и если подстрока найдена, возвращает `true`.
+
+```php
+$nickname = 'devel.next';
+
+if (str::contains($nickname, '.')) {
+    alert('Ник содержит точку');
+}
+```
+
+---
+
+### `count()`
+```php
+str::count(string $string, string $subString, int $offset = 0): int
+```
+Возвращает число вхождений подстроки `$subString` в строку `$string` начиная с символа `$offset` (по-умолчанию с начала строки).
+
+```php
+$string = 'hello develnext';
+
+$eCount = str::count($string, 'e');
+alert("В строке $eCount шт. символов 'e'");
+```
+
+---
+
 ### `lower()`
 ```php
 str::lower(string $string): string
@@ -333,3 +364,5 @@ str::trimLeft(string $string, string $charList = "\t\n\r\v\0 "): string
 > По-умолчанию пустыми символами являются `\t` - таб, `\n` и `\r` символы переноса строки, `\0` - нулевой символ и пробел.
 
 > См. также [`trim()`](#trim).
+
+---
