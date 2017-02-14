@@ -456,3 +456,18 @@ print_r(str::split($str, ','));
 // выведет array('car', 'air,hotel')
 print_r(str::split($str, ',', 2));
 ```
+
+---
+
+### `join()`
+```php
+str::join(Iterator|array $iterable, string $separator, int $limit = 0): string
+```
+Соединяет все элементы массива или итератора `$iterable` в строку через разделитель `$separator`. Эквивалент `implode()`, за исключением того, что еще умеет работать с любыми итерируемыми объектами.
+
+```php
+$array = ['car', 'air', 'hotel'];
+
+// выведет 'car--air--hotel'
+print_r(str::join($array, '--'));
+```
