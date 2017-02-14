@@ -399,3 +399,41 @@ str::trimLeft(string $string, string $charList = "\t\n\r\v\0 "): string
 > См. также [`trim()`](#trim).
 
 ---
+
+### `reverse()`
+```php
+str::reverse(string $string): string
+```
+Переворачивает строку `$string`.
+
+```php
+$string = 'Hello';
+
+// выведет 'olleH'
+var_dump( str::reverse($string) );
+```
+
+---
+
+### `shuffle()`
+```php
+str::shuffle(string $string): string
+```
+Возвращает исходную строку `$string`, в которой все символы перемешаны в случайном порядке.
+
+---
+
+### `random()`
+```php
+str::random(int $length = 16, $set = 'qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM0123456789'): string
+```
+Возвращает случайную строку длиной `$length`, составленную из набора символов `$set`. По-умолчанию, если ничего не передать, вернет строку из 16 символов из латинского алфавита и цифр. 
+
+```php
+$randString = str::random();
+$randString = str::random(8);
+$randString = str::random(5, 'ABCDFE123');
+```
+
+---
+
