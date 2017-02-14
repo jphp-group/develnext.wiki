@@ -183,3 +183,62 @@ if (str::endsWith($string, '.mp3')) {
 ```
 
 > См. также [`startsWith()`](#startswith).
+
+---
+
+### `lower()`
+```php
+str::lower(string $string): string
+```
+Конвертирует все символы строки '$string' в нижний регистр, возвращает полученную строку.
+
+```php
+$string = 'Привет Мир';
+
+alert(str::lower($string)); // выведет 'привет мир'
+```
+> См. также [`upper()`](#upper).
+
+---
+
+### `lowerFirst()`
+```php
+str::lowerFirst(string $string): string
+```
+Возвращает строку, в который первый символ переведен в нижний регистр. 
+
+```php
+$string = 'GameDev';
+
+alert(str::lowerFirst($string)); // выведет 'gameDev'.
+```
+> См. также [`upperFirst()`](#upperfirst).
+
+---
+
+### `upper()`
+```php
+str::upper(string $string): string
+```
+Конвертирует все символы строки `$string` в верхний регистр и возвращает её.
+```php
+$string = 'HelloWorld';
+
+alert( str::upper($string) ); // выведет 'HELLOWORLD'.
+```
+> См. также [`lower()`](#lower).
+
+---
+
+### `upperFirst()`
+```php
+str::upperFirst(string $string): string
+```
+Возвращает строку, в который первый символ переведен в верхний регистр. 
+
+```php
+$string = 'gameDev';
+
+alert(str::lowerFirst($string)); // выведет 'GameDev'.
+```
+> См. также [`lowerFirst()`](#lowerfirst).
