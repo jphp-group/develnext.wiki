@@ -287,3 +287,20 @@ $string = 'hello!';
 
 alert(str::repeat($string, 3)); // выведет hello!hello!hello!
 ```
+
+---
+
+### `trim()`
+```php
+str::trim(string $string, string $charList = "\t\n\r\v\0 "): string
+```
+Обрезает пустые символы из `$charList` слева и справа от строки `$string`.
+
+> По-умолчанию пустыми символами являются `\t` - таб, `\n` и `\r` символы переноса строки, `\0` - нулевой символ и пробел.
+
+```php
+$string = '  DevelNext  ';
+
+// выведет просто DevelNext без пробелов справа и слева.
+alert(str::trim($string)); 
+`` 
