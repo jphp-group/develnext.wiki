@@ -502,3 +502,11 @@ $format = 'Привет, %s, это я, твоя %s';
 $string = str::format($format, 'Мир', 'Судьба');
 alert($string); // выведет 'Привет, Мир, это я, твоя Судьба'
 ```
+
+---
+
+### `uuid()`
+```php
+str::uuid(string $value = null): string
+```
+Возвращает случайный UUID идентификатор или от строки `$value`. UUID это строка примерно такого вида: `123e4567-e89b-12d3-a456-426655440000`, см. подробнее здесь: [https://ru.wikipedia.org/wiki/UUID](https://ru.wikipedia.org/wiki/UUID).
