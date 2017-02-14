@@ -216,7 +216,7 @@ str::isLower(string $string): bool
 
 ---
 
-### `isUpper`
+### `isUpper()`
 ```php
 str::isUpper(string $string): bool
 ```
