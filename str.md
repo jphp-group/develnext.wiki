@@ -421,6 +421,8 @@ str::shuffle(string $string): string
 ```
 Возвращает исходную строку `$string`, в которой все символы перемешаны в случайном порядке.
 
+> См. также [`random`](#random).
+
 ---
 
 ### `random()`
@@ -435,5 +437,22 @@ $randString = str::random(8);
 $randString = str::random(5, 'ABCDFE123');
 ```
 
+> См. также [`shuffle`](#shuffle).
+
 ---
 
+### `split()`
+```php
+str::split(string $string, string $separator, $limit = 0)
+```
+Разбивает строку `$string` на массив с помощью строки-разделителя `$separator`. Эквивалент `explode()`. Можно указать максимум разбиений через `$limit`, `0` - означает отсутствие максимума.
+
+```php
+$str = 'car,air,hotel';
+
+// выведет array('car', 'air', 'hotel')
+print_r(str::split($str, ','));
+
+// выведет array('car', 'air,hotel')
+print_r(str::split($str, ',', 2));
+```
