@@ -1,7 +1,7 @@
 - **class** `reflect` (`php\lib\reflect`).
 
 ```php
-use php\lib\str;
+use php\lib\reflect;
 ```
 Утилитный класс для работы с рефлексией в php, позволяет получать необходимую информацию о классах и типах.
 
@@ -9,7 +9,7 @@ use php\lib\str;
 
 #### Статичные методы
 
-- [`typeOf()`](#typeof)
+- `reflect::`[`typeOf()`](#typeof)
 - [`typeModule()`](#typemodule)
 - [`functionModule()`](#functionmodule)
 - [`newInstance()`](#newinstance)
@@ -29,3 +29,27 @@ $car = new Car();
 
 var_dump( reflect::typeOf($car) ); // выведет Car.
 ```
+
+---
+
+### `typeModule()`
+```php
+typeModule(string $typeName): php\lang\Module
+```
+Метод возвращает модуль класса в виде объекта [Module](Module).
+
+---
+
+### `functionModule()`
+```php
+functionModule(string $funcName): php\lang\Module
+```
+Метод возвращает модуль функции в виде объекта [Module](Module).
+
+---
+
+### `newInstance()`
+```php
+newInstance(string $className, array array $args = null, bool $withConstruct = true): object
+```
+Создает объект класса `$className` с передачей аргументов конструктору класса из массива `$args`. Можно отключить вызов конструктора при создании объекта через аргумент `$withCounstruct`.
