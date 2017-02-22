@@ -95,4 +95,15 @@ arr::toArray(array|Iterator $collection, bool $withKeys = false): array
 
 ---
 
-### ``
+### `toList()`
+```php
+toList($collection, ...$others): array
+```
+Формирует список из массивов и обычных значений в единый одномерный массив. Чтобы понять, как работает функция, лучше взглянуть на пример:
+
+```php
+$list = arr::toList(['x' => 10, 20], 30, ['x' => 50, 60]);
+
+var_dump($list);
+// выведет [10, 20, 30, 50, 60]
+```
