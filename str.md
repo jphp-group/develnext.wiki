@@ -1,4 +1,6 @@
 - **class** `str` (`php\lib\str`).
+- **package** `std`.
+
 ```php
 use php\lib\str;
 ```
