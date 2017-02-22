@@ -30,4 +30,23 @@
 <a name=autoloading />
 ### Автозагрузка пакетов
 
-JPHP из коробки предоставляет механизм автозагрузки пакетов по аналогии с автозагрузкой классов. Реализуется он через класс `php\lang\PackageLoader` и в движке для develnext реализован свой загрузчик пакетов [`FrameworkPackageLoader`](https://github.com/jphp-compiler/develnext/blob/master/jphp-app-framework/src/php/framework/FrameworkPackageLoader.php).
+JPHP из коробки предоставляет механизм автозагрузки пакетов по аналогии с автозагрузкой классов. Реализуется он через класс `php\lang\PackageLoader` и в движке для develnext реализован свой загрузчик пакетов [`FrameworkPackageLoader`](https://github.com/jphp-compiler/develnext/blob/master/jphp-app-framework/src/php/framework/FrameworkPackageLoader.php), который реализует следующий механизм подключения пакетов:
+
+1. Все пакеты находятся в папке ресурсов `.packages`, в текстовом файле `.packages/<имя пакета>.pkg`.
+2. Опционально подключается файл `.packages/<имя пакета>.php` при подключении пакета (файл не обязателен).
+3. Файл пакета `.pkg` содержит список классов, функций и констант в следующем формате:
+```ini
+[classes]
+Class1
+namespace1\Class2
+...
+
+[functions]
+func1
+func2
+namespace1\func3
+
+[constants]
+constant1
+namespace2\constant2
+```
