@@ -1,7 +1,10 @@
 - **class** `reflect` (`php\lib\reflect`).
+- **package** `std`
 
 ```php
 use php\lib\reflect;
+// или
+use std;
 ```
 Утилитный класс для работы с рефлексией в php, позволяет получать необходимую информацию о классах и типах.
 
