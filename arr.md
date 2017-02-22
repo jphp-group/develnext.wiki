@@ -15,6 +15,22 @@ use std;
 - `arr ::`[`count()`](#count)
 - `arr ::`[`has()`](#has)
 - `arr ::`[`toArray()`](#toarray)
+- `arr ::`[`of()`](#of)
+- `arr ::`[`toList()`](#tolist)
+- `arr ::`[`keys()`](#keys)
+- `arr ::`[`combine()`](#combine)
+- `arr ::`[`map()`](#map)
+- `arr ::`[`flatten()`](#flatten)
+- `arr ::`[`sort()`](#sort)
+- `arr ::`[`sortByKeys()`](#sortbykeys)
+- `arr ::`[`peak()`](#peak)
+- `arr ::`[`push()`](#push)
+- `arr ::`[`pop()`](#pop)
+- `arr ::`[`shift()`](#shift)
+- `arr ::`[`unshift()`](#unshift)
+- `arr ::`[`first()`](#first)
+- `arr ::`[`firstKey()`](#firstkey)
+- `arr ::`[`reverse()`](#reverse)
 
 ---
 
@@ -74,3 +90,9 @@ arr::toArray(array|Iterator $collection, bool $withKeys = false): array
 
 ---
 
+### `of()`
+Метод псевдоним к методу [`toArray()`](#toarray), см. выше.
+
+---
+
+### ``
