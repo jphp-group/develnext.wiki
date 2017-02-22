@@ -9,10 +9,10 @@ use php\lib\reflect;
 
 #### Статичные методы
 
-- `reflect::`[`typeOf()`](#typeof)
-- [`typeModule()`](#typemodule)
-- [`functionModule()`](#functionmodule)
-- [`newInstance()`](#newinstance)
+- `reflect ::`[`typeOf()`](#typeof)
+- `reflect ::`[`typeModule()`](#typemodule)
+- `reflect ::`[`functionModule()`](#functionmodule)
+- `reflect ::`[`newInstance()`](#newinstance)
 
 ---
 
