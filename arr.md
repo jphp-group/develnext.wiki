@@ -41,3 +41,31 @@ class Cars imlements Countable {
 $cars = new Cars();
 $carCount = arr::count($cars); // carCount будет 3.
 ```
+
+---
+
+### `has()`
+```php
+arr::has(array|Traversable $collection, mixed $value, bool $strict = false): bool
+```
+Метод возвращает `true`, если в массиве или коллекции `$collection` есть значение `$value`. Можно задать строгость проверки через параметр `$strict`. Если проверка строгая, то кроме значений в массиве также будут сравниваться и типы как в операторе `===`.
+
+```php
+$array = ['banana', 'apple', 'plum'];
+
+if (arr::has($array, 'banana')) {
+    // в массиве есть banana.
+}
+```
+
+> Метод немного напоминает по своей работе функцию `in_array()` из классического php.
+
+---
+
+### `toArray()`
+```php
+arr::toArray(array|Iterator $collection, bool $withKeys = false): array
+```
+Метод конвертирует итератор в массив, если передан массив вместо итератора, то возвратиться массив без ключей. По-умолчанию метод не сохраняет ключи итератора и массива `$collection`, но можно их сохранять, передав в параметр `$withKeys` значение `true`.
+
+---
