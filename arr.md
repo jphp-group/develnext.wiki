@@ -15,3 +15,10 @@ use std;
 - `arr ::`[`count()`](#count)
 - `arr ::`[`has()`](#has)
 - `arr ::`[`toArray()`](#toarray)
+
+---
+
+### `count()`
+```php
+arr::count(array|Countable|Iterator $collection): int
+```
