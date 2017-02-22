@@ -42,6 +42,8 @@ $cars = new Cars();
 $carCount = arr::count($cars); // carCount будет 3.
 ```
 
+> ℹ️ Метод работает таким же образом как функция `count()` и `sizeof()` из классического php.
+
 ---
 
 ### `has()`
