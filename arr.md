@@ -247,3 +247,36 @@ $lastNum = arr::pop($nums);
 var_dump($lastNum); // выведет 4.
 var_dump($nums); // выведет [1, 2, 3].
 ```
+
+---
+
+### `shift()`
+```php
+arr::shift(array &$array): mixed
+```
+Возвращает первый элемент массива и удаляет его.
+
+```php
+$nums = [1, 2, 3, 4];
+
+$firstNum = arr::shift($nums);
+
+var_dump($firstNum); // выведет 1.
+var_dump($nums); // выведет [2, 3, 4].
+```
+
+---
+
+### `unshift()`
+```php
+arr::unshift(array &$array, ...$values)
+```
+Добавляет в начало массива `$array` один или несколько элементов.
+
+```php
+$nums = [4, 5];
+
+arr::unshift($nums, 3, 2, 1);
+
+var_dump($nums); // выведет [1, 2, 3, 4, 5];
+```
