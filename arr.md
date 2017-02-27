@@ -219,7 +219,7 @@ var_dump(arr::peak($nums)); // выведет 5!
 
 ### `push()`
 ```php
-push(array|ArrayAccess &$array, ...$values)
+arr::push(array|ArrayAccess &$array, ...$values)
 ```
 Добавляет элемент или несколько элементов в конец массива `$array` или объекта с реализацией `ArrayAccess`.
 
@@ -229,4 +229,21 @@ $nums = [1, 2];
 arr::push($nums, 3, 4, 5);
 
 var_dump($nums); // выведет [1, 2, 3, 4, 5];
+```
+
+---
+
+### `pop()`
+```php
+arr::pop(array &$array): mixed
+```
+Возвращает последний элемент массива и удаляет его. 
+
+```php
+$nums = [1, 2, 3, 4];
+
+$lastNum = arr::pop($nums);
+
+var_dump($lastNum); // выведет 4.
+var_dump($nums); // выведет [1, 2, 3].
 ```
