@@ -276,7 +276,39 @@ arr::unshift(array &$array, ...$values)
 ```php
 $nums = [4, 5];
 
-arr::unshift($nums, 3, 2, 1);
+arr::unshift($nums, 1, 2, 3);
 
 var_dump($nums); // выведет [1, 2, 3, 4, 5];
+```
+
+---
+
+### `first()`
+```php
+arr::first(array|Traversable $collection): mixed
+```
+Возвращает первый элемент коллекции (массива или итератора).
+
+---
+
+### `firstKey()`
+```php
+arr::firstKey(array|Traversable $collection): string|int|null
+```
+Возвращает первый ключ коллекции (массива или итератора).
+
+---
+
+### `reverse()`
+```php
+arr::reverse(array $array): array
+```
+Возвращает перевернутый массив от `$array`.
+
+```php
+$array = [1, 2, 3];
+
+$newArray = arr::reverse($array);
+
+var_dump($newArray); // выведет [3, 2, 1].
 ```
