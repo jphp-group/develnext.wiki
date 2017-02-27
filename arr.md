@@ -192,3 +192,11 @@ $sortedArr = arr::sort($arr, function ($a, $b) {
 ```
 
 > Функция `$comparator` должна возвращать `0` если элементы равно, `1` - если элемент нужно помещать в начало, `-1` - если в конец.
+
+---
+
+### `sortByKeys()`
+```php
+arr::sortByKeys(array|Iterator $collection, callable $comparator = null, bool $saveKeys = false): array
+```
+Метод сортирует коллекцию `$collection` по её ключам, применяя для этого функцию `$comparator` для сравнения элементов. Функция очень похожа на `arr ::`[`sort()`](#sort), только сортирует по ключам, а не значениям.
