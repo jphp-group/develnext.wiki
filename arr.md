@@ -170,3 +170,25 @@ $newArray = arr::flatten($array);
 ```
 
 > См. также метод `arr ::`[`toList()`](#tolist).
+
+---
+
+### `sort()`
+```php
+arr::sort(array|Iterator $collection, callable $comparator = null, bool $saveKeys = false): array
+```
+Возвращает отсортированный массив, созданный на основе коллекции `$collection` (массив или итератор) с применением функции сравнения `$comparator`. По-умолчанию метод не сохраняет ключи, для этого есть параметр `$saveKeys`.
+
+```php
+$arr = [3, 9, 1, 4, 11];
+
+$sortedArr = arr::sort($arr, function ($a, $b) {
+   if ($a == $b) return 0;
+
+   return $a < $b ? 1 : -1;
+});
+
+// sortedArr -> [1, 3, 4, 9, 11];
+```
+
+> Функция `$comparator` должна возвращать `0` если элементы равно, `1` - если элемент нужно помещать в начало, `-1` - если в конец.
