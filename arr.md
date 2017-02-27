@@ -214,3 +214,19 @@ $nums = [1, 2, 3, 5];
 
 var_dump(arr::peak($nums)); // выведет 5!
 ```
+
+---
+
+### `push()`
+```php
+push(array|ArrayAccess &$array, ...$values)
+```
+Добавляет элемент или несколько элементов в конец массива `$array` или объекта с реализацией `ArrayAccess`.
+
+```php
+$nums = [1, 2];
+
+arr::push($nums, 3, 4, 5);
+
+var_dump($nums); // выведет [1, 2, 3, 4, 5];
+```
