@@ -135,3 +135,20 @@ $array = arr::combine(['x', 'y'], [20, 30]);
 
 var_dump($array); // [x => 20, y => 30]
 ```
+
+---
+
+### `map()`
+```php
+arr::map(array|Iterator $collection, callable $callback): array
+```
+Метод формирует из массива или итератора `$collection` новый массив с помощью вызова коллбэка `$callback` для каждого элемента.
+
+```php
+$array = [1, 2, 3, 4, 5];
+
+$newArray = arr::map($array, function ($value) { return $value + 1; });
+// newArray --> [2, 3, 4, 5, 6];
+```
+
+> Вторым параметром в callback передается ключ перебираемого массива или итератора.
