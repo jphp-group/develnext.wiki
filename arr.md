@@ -199,4 +199,4 @@ $sortedArr = arr::sort($arr, function ($a, $b) {
 ```php
 arr::sortByKeys(array|Iterator $collection, callable $comparator = null, bool $saveKeys = false): array
 ```
-Метод сортирует коллекцию `$collection` по её ключам, применяя для этого функцию `$comparator` для сравнения элементов. Функция очень похожа на `arr ::`[`sort()`](#sort), только сортирует по ключам, а не значениям.
+Метод сортирует коллекцию `$collection` по её ключам, применяя для этого функцию `$comparator` для сравнения элементов. Функция очень похожа на `arr ::`[`sort()`](#sort), только сортирует по ключам, а не значениям. В функцию `$comparator` передаются ключи коллекции, а не значения как в `sort()`.
