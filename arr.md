@@ -97,7 +97,7 @@ arr::toArray(array|Iterator $collection, bool $withKeys = false): array
 
 ### `toList()`
 ```php
-toList($collection, ...$others): array
+arr::toList($collection, ...$others): array
 ```
 Формирует список из массивов и обычных значений в единый одномерный массив. Чтобы понять, как работает функция, лучше взглянуть на пример:
 
@@ -106,4 +106,18 @@ $list = arr::toList(['x' => 10, 20], 30, ['x' => 50, 60]);
 
 var_dump($list);
 // выведет [10, 20, 30, 50, 60]
+```
+
+---
+
+### `keys()`
+```php
+arr::keys(array $array): array
+```
+Метод возвращает ключи массива `$array`, похожая функция `array_keys()`.
+
+```php
+$array = ['x' => 20, 'y' => 30];
+
+var_dump(arr::keys($array)); // выведет ['x', 'y']
 ```
