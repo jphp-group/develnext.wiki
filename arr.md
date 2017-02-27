@@ -168,3 +168,5 @@ $array = [1, ['a', 'b'], [[333, 666], [77, 88]]];
 $newArray = arr::flatten($array);
 // newArray --> [1, 'a', 'b', 333, 666, 77, 88];
 ```
+
+> См. также метод `arr ::`[`toList()`](#tolitst).
