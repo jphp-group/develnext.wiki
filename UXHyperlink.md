@@ -23,3 +23,19 @@ use php\gui\UXHyperlink;
 
 ### `visited` (bool)
 Свойство возвращает `true`, если на ссылку уже кликали.
+
+---
+
+## Методы
+
+### `__construct()`
+```php
+__construct(string $text = '', UXNode $graphic = null)
+```
+
+```php
+$link = new UXHyperlink("Go to google.com");
+$link->on('action', function () {
+    browse('http://google.com');
+}); 
+```
