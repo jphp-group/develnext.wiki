@@ -121,3 +121,17 @@ $array = ['x' => 20, 'y' => 30];
 
 var_dump(arr::keys($array)); // выведет ['x', 'y']
 ```
+
+---
+
+### `combine()`
+```php
+arr::combine(array|Iterator $keys, array|Iterator $values): array
+``
+Формирует один массив из ключей `$keys` и значений `$values`. Метод похож на функцию `array_combine()`, однако умеет работать не только с массивами, но и с итераторами!
+
+```php
+$array = arr::combine(['x', 'y'], [20, 30]);
+
+var_dump($array); // [x => 20, y => 30]
+```
