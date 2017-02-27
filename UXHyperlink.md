@@ -12,10 +12,14 @@ use php\gui\UXHyperlink;
 ---
 
 #### Свойства
-- `->`[`labelFor`](#labelfor-uxnode)
-- `->`[`autosize`](#autosize-bool) (только у потомка `UXLabelEx`).
-- См. у класса родителя [`UXLabeled`](UXLabeled).
+- `->`[`visited`](#visited-bool).
+- См. у класса родителя [`UXButtonBase`](UXButtonBase).
 
 #### Методы
 - [Конструктор (`new`)](#__construct) `__construct`
-- См. у класса родителя [`UXLabeled`](UXLabeled).
+- См. у класса родителя [`UXButtonBase`](UXButtonBase).
+
+---
+
+### `visited` (bool)
+Свойство возвращает `true`, если на ссылку уже кликали.
