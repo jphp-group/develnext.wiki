@@ -1,4 +1,4 @@
-- **class** <img src="https://cloud.githubusercontent.com/assets/1113915/22618547/46438f0a-eaf0-11e6-8e88-689f576cb5b6.png" align="top" /> `UXHyperlink` (`php\gui\UXHyperlink`) **extends** [`UXLabeled`](UXLabeled).
+- **class** <img src="https://cloud.githubusercontent.com/assets/1113915/23369179/8d17bd96-fd21-11e6-8115-54e6a64c63df.png" align="top" /> `UXHyperlink` (`php\gui\UXHyperlink`) **extends** [`UXLabeled`](UXLabeled).
 ```php
 use php\gui\UXHyperlink;
 ```
