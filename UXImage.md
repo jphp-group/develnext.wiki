@@ -111,7 +111,7 @@ $image->save('path/to/image.jpg', 'jpg');
 
 ### `ofUrl()`
 ```php
-ofUrl(string $url, bool $background = false)  
+UXImage::ofUrl(string $url, bool $background = false): UXImage  
 ```
 Загружает изображения по url.
 
