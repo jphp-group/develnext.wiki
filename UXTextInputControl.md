@@ -91,3 +91,8 @@ alert($this->textField->selectedText);
 
 $this->textField->selectedText = 'newText';
 ```
+
+---
+
+### `promptText` (string)
+Текст подсказки для ввода, отображается когда на компоненте нет фокуса и когда текст компонента пустой.
