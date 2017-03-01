@@ -12,6 +12,8 @@ use php\gui\UXTextField;
 ---
 
 #### Свойства
+- `->`[`alignment`](#alignment-string)
+- `->`[`prefColumnCount`](#prefcolumncount-int)
 - См. у класса родителя [`UXTextInputControl`](UXTextInputControl).
 
 #### Методы
