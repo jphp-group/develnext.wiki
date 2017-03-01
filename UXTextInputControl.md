@@ -2,7 +2,7 @@
 
 > Классы наследники:
 
-> [`UXTextFiled`](UXTextFiled), [`UXTextArea`](UXTextArea).
+> [`UXTextField`](UXTextField), [`UXTextArea`](UXTextArea).
 
 Базовый абстрактный класс всех компонентов, предназначенных для ввода текстовой информации.
 
