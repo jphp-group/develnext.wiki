@@ -49,3 +49,19 @@
 - `->`[`redo()`](#redo)
 - `->`[`commitValue()`](#commitvalue)
 - `->`[`cancelEdit()`](#canceledit)
+
+---
+
+## Свойства
+
+### `text` (string)
+Введенный текст.
+
+---
+
+### `font` ([UXFont](UXFont))
+Шрифт текст для ввода. 
+
+```php
+$field->font = UXFont::of('Tahoma', 16);
+```
