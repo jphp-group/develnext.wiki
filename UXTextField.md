@@ -40,3 +40,12 @@ use php\gui\UXTextField;
 ---
 
 ## Методы
+
+### `__construct()`
+```php
+__construct(string $text = '')
+```
+
+```php
+$field = new UXTextField("Text");
+```
