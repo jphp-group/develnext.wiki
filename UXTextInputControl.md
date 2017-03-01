@@ -85,3 +85,9 @@ var_dump($field->selection);
 
 ### `selectedText` (string)
 Выделенный текст компонента для ввода. Свойство можно как читать, так и менять. При смене значения этого свойства, выделенный текст заменяется на новый.
+
+```php
+alert($this->textField->selectedText);
+
+$this->textField->selectedText = 'newText';
+```
