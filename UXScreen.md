@@ -17,8 +17,8 @@ use php\gui\UXScreen;
 - `->`[`visualBounds`](#visualbounds-array) - _размеры рабочей области экрана_
 
 #### Статичные методы
-- `UXScreen:: `[`getPrimary()`](#getprimary)
-- `UXScreen:: `[`getScreens()`](#getscreens)
+- `UXScreen:: `[`getPrimary()`](#getprimary) - _главный экран_
+- `UXScreen:: `[`getScreens()`](#getscreens) - _список всех экранов_
 
 ---
 
