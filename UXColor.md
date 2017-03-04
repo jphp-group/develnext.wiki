@@ -13,14 +13,14 @@ use php\gui\paint\UXColor;
 #### Свойства
 > Все свойства только для чтения!
 
-- [red](#red-double)
-- [green](#green-double)
-- [blue](#blue-double)
-- [opacity](#opacity-double)
-- [brightness](#brightness-double)
-- [hue](#hue-double)
-- [saturation](#saturation-double)
-- [webValue](#webvalue-string)
+- `->`[`red`](#red-double) - _уровень красного_
+- `->`[`green`](#green-double) - _уровень зеленого_
+- `->`[`blue`](#blue-double) - _уровень синего_
+- `->`[`opacity`](#opacity-double) - _прозрачность_
+- `->`[`brightness`](#brightness-double) - _яркость_
+- `->`[`hue`](#hue-double) - _оттенок_
+- `->`[`saturation`](#saturation-double) - _насыщенность_
+- `->`[`webValue`](#webvalue-string) - _HTML вид цвета_
 
 #### Методы
 - [Конструктор](#__construct) `__construct`
