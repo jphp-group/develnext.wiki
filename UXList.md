@@ -13,25 +13,25 @@ use php\gui\UXList;
 - и др...
 
 #### Свойства
- - `->`[`count`](#count-int)
+ - `->`[`count`](#count-int) - _количество элементов_
 
 #### Методы
-- [Конструктор (`new`)](#__construct) `__construct`
+- [Конструктор (`new`)](#__construct) `__construct` - _создание объекта_
 - Системные
- - `->`[`count()`](#count)
- - `->`[`indexOf()`](#indexof)
- - `->`[`has()`](#has)
- - `->`[`add()`](#add)
- - `->`[`addAll()`](#addall)
- - `->`[`insert()`](#insert)
- - `->`[`insertAll()`](#insertall)
- - `->`[`replace()`](#replace)
- - `->`[`setAll()`](#setAll)
- - `->`[`remove()`](#remove)
- - `->`[`removeByIndex()`](#removebyindex)
- - `->`[`clear()`](#clear)
- - `->`[`last()`](#last)
- - `->`[`addListener()`](#addlistener)
+ - `->`[`count()`](#count) - _количество элементов_
+ - `->`[`indexOf()`](#indexof) - _индекс элемента_
+ - `->`[`has()`](#has) - _содержит ли элемент_
+ - `->`[`add()`](#add) - _добавить один элемент_
+ - `->`[`addAll()`](#addall) - _добавить несколько элементов_
+ - `->`[`insert()`](#insert) - _вставить один элемент_
+ - `->`[`insertAll()`](#insertall) - _вставить несколько_
+ - `->`[`replace()`](#replace) - _заменить элемент на другой_
+ - `->`[`setAll()`](#setAll) - _очистить и добавить несколько_
+ - `->`[`remove()`](#remove) - _удалить элемент_
+ - `->`[`removeByIndex()`](#removebyindex) - _удалить по индексу_
+ - `->`[`clear()`](#clear) - _очистить_
+ - `->`[`last()`](#last) - _последний элемент_
+ - `->`[`addListener()`](#addlistener) - _добавить слушателя на изменения_
 
 ---
 
