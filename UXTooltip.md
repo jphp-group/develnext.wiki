@@ -11,14 +11,14 @@ use php\gui\UXTooltip;
 ---
 
 #### Свойства
-- [text](#text-string)
-- [textAlignment](#textalignment-string)
-- [textOverrun](#textoverrun-string)
-- [font](#font-uxfont)
-- [graphic](#graphic-uxnode)
-- [graphicTextGap](#graphictextgap-double)
-- [activated](#activated-bool)
-- [wrapText](#wraptext-bool)
+- `->`[`text`](#text-string)
+- `->`[`textAlignment`](#textalignment-string)
+- `->`[`textOverrun`](#textoverrun-string)
+- `->`[`font`](#font-uxfont)
+- `->`[`graphic`](#graphic-uxnode)
+- `->`[`graphicTextGap`](#graphictextgap-double)
+- `->`[`activated`](#activated-bool)
+- `->`[`wrapText`](#wraptext-bool)
 
 #### Статичные методы
 - [of()](#of)
