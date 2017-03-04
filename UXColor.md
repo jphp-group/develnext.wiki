@@ -1,4 +1,6 @@
 - **class** `UXColor` (`php\gui\paint\UXColor`)
+- **package** `gui`
+
 ```php
 use php\gui\paint\UXColor;
 ```
