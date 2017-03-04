@@ -1,5 +1,5 @@
-- **class** `UXScreen` (`php\gui\UXScreen`).
-- **package** `gui`.
+- **class** `UXScreen` (`php\gui\UXScreen`)
+- **package** `gui`
 
 ```php
 use php\gui\UXScreen;
