@@ -1,4 +1,6 @@
 - **class** `UXImage` (`php\gui\UXImage`)
+- **package** `gui`
+
 ```php
 use php\gui\UXImage;
 ```
