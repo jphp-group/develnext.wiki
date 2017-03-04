@@ -33,8 +33,8 @@ use php\gui\paint\UXColor;
 - `->`[`getWebValue()`](#getwebvalue) - _HTML вид цвета_
 
 #### Статичные методы
-- `UXColor:: `[`of()`](#of)
-- `UXColor:: `[`rgb()`](#rgb)
+- `UXColor:: `[`of()`](#of) - _создание цвета_
+- `UXColor:: `[`rgb()`](#rgb) - _создание цвета из r, g, b_
 
 ---
 
