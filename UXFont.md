@@ -8,11 +8,11 @@ use php\gui\text\UXFont;
 ---
 
 #### Свойства
-- `->`[`name`](#name-string)
-- `->`[`family`](#family-string)
-- `->`[`size`](#size-int)
-- `->`[`style`](#style-string)
-- `->`[`lineHeight`](#lineheight-double)
+- `->`[`name`](#name-string) - _имя шрифта_
+- `->`[`family`](#family-string) - _имя группы шрифтов_
+- `->`[`size`](#size-int) - _размер_
+- `->`[`style`](#style-string) - _стиль_
+- `->`[`lineHeight`](#lineheight-double) - _высота одного символа в пикселях_
 
 #### Статичные методы
 - `UXFont ::`[`of()`](#of)
