@@ -23,7 +23,7 @@ use php\gui\paint\UXColor;
 - `->`[`webValue`](#webvalue-string) - _HTML вид цвета_
 
 #### Методы
-- [Конструктор](#__construct) `__construct`
+- [Конструктор](#__construct) `__construct` - _создание цвета_
 - `->`[`grayscale()`](#grayscale) - _черно-белый фильтр_
 - `->`[`invert()`](#invert) - _инвертировать_
 - `->`[`saturate()`](#saturate) - _более насыщенный цвет_
