@@ -24,17 +24,17 @@ use php\gui\paint\UXColor;
 
 #### Методы
 - [Конструктор](#__construct) `__construct`
-- [grayscale()](#grayscale)
-- [invert()](#invert)
-- [saturate()](#saturate)
-- [desaturate()](#desaturate)
-- [interpolate()](#interpolate)
-- [getRGB()](#getrgb)
-- [getWebValue()](#getwebvalue)
+- `->`[`grayscale()`](#grayscale) - _черно-белый фильтр_
+- `->`[`invert()`](#invert) - _инвертировать_
+- `->`[`saturate()`](#saturate) - _более насыщенный цвет_
+- `->`[`desaturate()`](#desaturate) - _менее насыщенный цвет_
+- `->`[`interpolate()`](#interpolate) - _интерполяция цвета_
+- `->`[`getRGB()`](#getrgb) - _RGB int значение цвета_
+- `->`[`getWebValue()`](#getwebvalue) - _HTML вид цвета_
 
 #### Статичные методы
-- [of()](#of)
-- [rgb()](#rgb)
+- `UXColor:: `[`of()`](#of)
+- `UXColor:: `[`rgb()`](#rgb)
 
 ---
 
