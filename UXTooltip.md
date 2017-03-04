@@ -21,9 +21,9 @@ use php\gui\UXTooltip;
 - `->`[`wrapText`](#wraptext-bool) - _Переносить текст_
 
 #### Статичные методы
-- [of()](#of)
-- [install()](#install)
-- [uninstall()](#uninstall)
+- `UXTooltip ::`[`of()`](#of) - _создать подсказку_
+- `UXTooltip ::`[`install()`](#install) - _установить подсказку_
+- `UXTooltip ::`[`uninstall()`](#uninstall) - _удалить подсказку_
 
 ---
 
