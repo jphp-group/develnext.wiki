@@ -11,7 +11,7 @@ use php\gui\UXImage;
 #### Свойства
 - `->`[`width`](#width-double) - _ширина_
 - `->`[`height`](#height-double) - _высота_
-- `->`[`progress`](#progress-double) - _прогресс_
+- `->`[`progress`](#progress-double) - _прогресс загрузки_
 
 #### Статичные методы
  - `UXImage ::`[`ofUrl()`](#ofurl) - _создать изображение из URL_
