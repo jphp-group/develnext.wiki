@@ -12,13 +12,13 @@ use php\gui\UXScreen;
 #### Свойства
 > Все свойства только для чтения!
 
-- [dpi](#dpi-double)
-- [bounds](#bounds-array)
-- [visualBounds](#visualbounds-array)
+- `->`[`dpi`](#dpi-double) - _DPI экрана_
+- `->`[`bounds`](#bounds-array) - _размеры экрана_
+- `->`[`visualBounds`](#visualbounds-array) - _размеры рабочей области экрана_
 
 #### Статичные методы
-- [getPrimary()](#getprimary)
-- [getScreens()](#getscreens)
+- `UXScreen:: `[`getPrimary()`](#getprimary)
+- `UXScreen:: `[`getScreens()`](#getscreens)
 
 ---
 
