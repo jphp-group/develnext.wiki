@@ -1,4 +1,6 @@
 - **class** `UXList` (`php\gui\UXList`)
+- **package** `gui`
+
 ```php
 use php\gui\UXList;
 ```
