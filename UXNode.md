@@ -1,4 +1,5 @@
 - **class** `UXnode` (`php\gui\UXNode`)
+- **package** `gui`
 
 > Классы наследники:
 
