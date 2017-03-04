@@ -9,21 +9,21 @@ use php\gui\UXImage;
 > Если вам нужен класс визуального компонента "Изображения", смотрите [UXImageView](UXImageView) или [UXImageArea](UXImageArea).
 
 #### Свойства
-- `->`[`width`](#width-double)
-- `->`[`height`](#height-double)
-- `->`[`progress`](#progress-double)
+- `->`[`width`](#width-double) - _ширина_
+- `->`[`height`](#height-double) - _высота_
+- `->`[`progress`](#progress-double) - _прогресс_
 
 #### Статичные методы
- - `UXImage ::`[`ofUrl()`](#ofurl)
+ - `UXImage ::`[`ofUrl()`](#ofurl) - _создать изображение из URL_
 
 #### Методы
- - [Конструктор (`new`)](#__construct) `__construct`
- - `->`[`getPixelColor()`](#getpixelcolor)
- - `->`[`getPixelARGB()`](#getpixelargb)
- - `->`[`cancel()`](#cancel)
- - `->`[`isError()`](#iserror)
- - `->`[`isBackgroundLoading()`](#isbackgroundloading)
- - `->`[`save()`](#save)
+ - [Конструктор (`new`)](#__construct) `__construct` - _создание изображения_
+ - `->`[`getPixelColor()`](#getpixelcolor) - _цвет пикселя_
+ - `->`[`getPixelARGB()`](#getpixelargb) - _цвет пикселя в ARGB_
+ - `->`[`cancel()`](#cancel) - _отмена загрузки_
+ - `->`[`isError()`](#iserror) - _ошибка загрузки_
+ - `->`[`isBackgroundLoading()`](#isbackgroundloading) - _фоновая ли загрузка_
+ - `->`[`save()`](#save) - _сохранение изображения_
 
 ---
 
