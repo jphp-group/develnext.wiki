@@ -60,5 +60,6 @@ UXClipboard::setText(string $text)
 Метод помещает текст `$text` в буфер обмена.
 
 ```php
+// поместить текст в буфер обмена.
 UXClipboard::setText('Hello World');
 ```
