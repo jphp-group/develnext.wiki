@@ -70,7 +70,7 @@ UXClipboard::setText('Hello World');
 ```php
 UXClipboard::setContent(array $content)
 ```
-Метод помещает разнообразный контент (текст, изображения, файлы и т.д.) в буфер обмена. В массиве `$content` под различными ключами передается нужный контент: `text` для текст, `image` для изображения объект UXImage, `files` для списка путей к файлам в виде массива или итератора, `html` для html, `url` для ссылки.
+Метод помещает разнообразный контент (текст, изображения, файлы и т.д.) в буфер обмена. В массиве `$content` под различными ключами передается нужный контент: `text` для текст, `image` для изображения объект [UXImage](UXImage), `files` для списка путей к файлам в виде массива или итератора, `html` для html, `url` для ссылки.
 
 ```php
 UXClipboard::setContent([
@@ -81,3 +81,11 @@ UXClipboard::setContent([
      'image' => new UXImage('path/to/image.png')
 ]);
 ```
+
+---
+
+### `getImage()`
+```php
+UXClipboard::getImage(): UXImage
+```
+Метод возвращает изображения из буфера обмена в виде объекта [UXImage](UXImage).
