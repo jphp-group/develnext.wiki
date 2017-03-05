@@ -89,3 +89,7 @@ UXClipboard::setContent([
 UXClipboard::getImage(): UXImage
 ```
 Метод возвращает изображения из буфера обмена в виде объекта [UXImage](UXImage).
+
+```php
+$this->clipImage->image = UXClipboard::getImage();
+```
