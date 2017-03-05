@@ -15,23 +15,23 @@ use php\gui\text\UXFont;
 - `->`[`lineHeight`](#lineheight-double) - _высота одного символа в пикселях_
 
 #### Статичные методы
-- `UXFont ::`[`of()`](#of)
-- `UXFont ::`[`load()`](#load)
-- `UXFont ::`[`getDefault()`](#getdefault)
-- `UXFont ::`[`getFontNames()`](#getfontnames)
-- `UXFont ::`[`getFamilies()`](#getfamilies)
+- `UXFont ::`[`of()`](#of) - _создать шрифт_
+- `UXFont ::`[`load()`](#load) - _загрузить шрифт из ресурса или файла_
+- `UXFont ::`[`getDefault()`](#getdefault) - _шрифт по-умолчанию_
+- `UXFont ::`[`getFontNames()`](#getfontnames) - _список названий всех доступных шрифтов_
+- `UXFont ::`[`getFamilies()`](#getfamilies) - _список все названий групп доступных шрифтов_
 
 #### Методы
 
-- [Конструктор (`new`)](#__construct) `__construct`
-- `->`[`withName()`](#withname)
-- `->`[`withSize()`](#withsize)
-- `->`[`withNameAndSize()`](#withnameandsize)
-- `->`[`withBold()`](#withbold)
-- `->`[`withThin()`](#withthin)
-- `->`[`withItalic()`](#withitalic)
-- `->`[`withRegular()`](#withregular)
-- `->`[`calculateTextWidth()`](#calculatetextwidth)
+- [Конструктор (`new`)](#__construct) `__construct` - _создание шрифта_
+- `->`[`withName()`](#withname) - _шрифт с другим названием_
+- `->`[`withSize()`](#withsize) - _шрифт с другим размером_
+- `->`[`withNameAndSize()`](#withnameandsize) - _шрифт с другим названием и размером_
+- `->`[`withBold()`](#withbold) - _шрифт с жирностью_
+- `->`[`withThin()`](#withthin) - _шрифт без жирности_
+- `->`[`withItalic()`](#withitalic) - _шрифт с наклоном_
+- `->`[`withRegular()`](#withregular) - _шрифт без наклона и жирности_
+- `->`[`calculateTextWidth()`](#calculatetextwidth) - _посчитать ширину текста в пикселях для шрифта_
 
 ---
 
