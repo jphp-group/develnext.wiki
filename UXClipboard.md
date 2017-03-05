@@ -25,3 +25,28 @@ use gui;
 - `UXClipboard ::`[`hasImage()`](#hasimage) - _есть ли изображение в буфере_
 - `UXClipboard ::`[`hasFiles()`](#hasfiles) - _есть ли пути к файлам в буфере_
 - `UXClipboard ::`[`hasHtml()`](#hashtml) - _есть ли html в буфере_
+
+---
+
+## Статичные методы
+
+### `clear()`
+Очистить буфер обмена от любых данных.
+
+```php
+// очистка буфера
+UXClipboard::clear();
+```
+
+---
+
+### `getText()`
+```php
+UXClipboard::getText(): string
+```
+Метод возвращает текст из буфера обмена, если его там нет, возвращает `null`.
+
+```php
+// показать текст из буфера обмена
+alert(UXClipboard::getText());
+```
