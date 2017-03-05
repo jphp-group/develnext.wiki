@@ -63,3 +63,21 @@ UXClipboard::setText(string $text)
 // поместить текст в буфер обмена.
 UXClipboard::setText('Hello World');
 ```
+
+---
+
+### `setContent()`
+```php
+UXClipboard::setContent(array $content)
+```
+Метод помещает разнообразный контент (текст, изображения, файлы и т.д.) в буфер обмена. В массиве `$content` под различными ключами передается нужный контент: `text` для текст, `image` для изображения объект UXImage, `files` для списка путей к файлам в виде массива или итератора, `html` для html, `url` для ссылки.
+
+```php
+UXClipboard::setContent([
+     'files' => ['path/to/file1.png', 'path/to/file2.png'],
+     'text' => 'foobar text',
+     'url' => 'http://develnext.org',
+     'html' => '<b>World</b>',
+     'image' => new UXImage('path/to/image.png')
+]);
+```
