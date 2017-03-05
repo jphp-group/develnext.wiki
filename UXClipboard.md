@@ -96,3 +96,18 @@ UXClipboard::getImage(): UXImage
 // загрузить изображения из буфера в компонент изображение.
 $this->clipImage->image = UXClipboard::getImage();
 ```
+
+---
+
+### `getFiles()`
+```php
+UXClipboard::getFiles(): array
+```
+Метод возвращает список путей к файлам из буфера обмена. 
+
+> :information_source: Копирование файлов в различных ОС происходит через помещения их полных путей в буфер обмена.
+
+```php
+$files = UXClipboard::getFiles();
+print_r($files);
+```
