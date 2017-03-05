@@ -64,6 +64,8 @@ UXClipboard::setText(string $text)
 UXClipboard::setText('Hello World');
 ```
 
+> :information_source: Смотрите также метод [`setContent()`](#setcontent).
+
 ---
 
 ### `setContent()`
