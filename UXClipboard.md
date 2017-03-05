@@ -91,5 +91,6 @@ UXClipboard::getImage(): UXImage
 Метод возвращает изображения из буфера обмена в виде объекта [UXImage](UXImage).
 
 ```php
+// загрузить изображения из буфера в компонент изображение.
 $this->clipImage->image = UXClipboard::getImage();
 ```
