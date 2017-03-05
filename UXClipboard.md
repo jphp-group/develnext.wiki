@@ -50,3 +50,15 @@ UXClipboard::getText(): string
 // показать текст из буфера обмена
 alert(UXClipboard::getText());
 ```
+
+---
+
+### `setText()`
+```php
+UXClipboard::setText(string $text)
+```
+Метод помещает текст `$text` в буфер обмена.
+
+```php
+UXClipboard::setText('Hello World');
+```
