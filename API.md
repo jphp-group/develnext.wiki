@@ -17,6 +17,7 @@
 - [UXScreen](UXScreen) - экран пользователя.
 - [UXTooltip](UXTooltip) - всплывающая подсказка.
 - [UXFont](UXFont) - шрифт. 
+- [UXClipboard](UXClipboard) - работа с буфером обмена.
 
 #### Вспомогательные
 - [Animation](Animation) - анимация для элементов интерфейса.
