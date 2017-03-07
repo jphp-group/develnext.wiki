@@ -15,3 +15,9 @@
 - `->`[`weekOfMonth()`](#weekofmonth) - _неделя объекта в рамках месяца_
 
 #### Статичные методы
+- `Time ::`[`now()`](#now) - _текущая дата и время_
+- `Time ::`[`today()`](#today) - _текущая дата без времени_
+- `Time ::`[`of()`](#of) - _создание даты и времени_
+- `Time ::`[`seconds()`](#seconds) - _unix timestamp в секундах_
+- `Time ::`[`millis()`](#millis) - _unix timestamp в миллисекундах_
+- `Time ::`[`nanos()`](#nanos) - _unix timestamp в наносекундах_
