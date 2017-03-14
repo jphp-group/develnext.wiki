@@ -20,7 +20,7 @@ F.A.Q.
 
 > Вопросы и ответы.
 
-- [IDE, Среда](IDE, Среда)
+- [IDE, Среда](IDE,-Среда)
 - [Переход с DevelStudio](Переход с DevelStudio)
 - [Переход с GameMaker](Переход с GameMaker)
 - [Язык PHP](Язык PHP)
