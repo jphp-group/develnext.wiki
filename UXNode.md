@@ -22,7 +22,7 @@
 - Системные
     - [data()](#data), [free()](#free), [isFree()](#isfree), [lookup()](#lookup), [lookupAll()](#lookupall)
 - Внешний вид
- - [relocate()](#relocate), [resize()](#resize), [hide()](#hide), [show()](#show), [toggle()](#toggle), [toFront()](#tofront), [toBack()](#toback), [requestFocus()](#requestfocus), [snapshot()](#snapshot), [screenToLocal()](#screentolocal)
+  - [relocate()](#relocate), [resize()](#resize), [hide()](#hide), [show()](#show), [toggle()](#toggle), [toFront()](#tofront), [toBack()](#toback), [requestFocus()](#requestfocus), [snapshot()](#snapshot), [screenToLocal()](#screentolocal)
 - События
  - [on()](#on), [off()](#off), [trigger()](#trigger), [observer()](#observer)
 - Другое
