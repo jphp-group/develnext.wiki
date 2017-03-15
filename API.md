@@ -35,6 +35,6 @@
  - <img align=top src=https://cloud.githubusercontent.com/assets/1113915/22618547/46438f0a-eaf0-11e6-8e88-689f576cb5b6.png> [UXLabel](UXLabel) - текст.
  - <img align=top src=https://cloud.githubusercontent.com/assets/1113915/23369179/8d17bd96-fd21-11e6-8115-54e6a64c63df.png> [UXHyperlink](UXHyperlink) - ссылка.
 - [UXTextInputControl](UXTextInputControl) - компоненты для ввода текста.
--- <img align=top src=https://cloud.githubusercontent.com/assets/1113915/23470109/9b7f01a0-feb6-11e6-8e6b-4b6915bc5214.png>  [UXTextField](UXTextField) - поле ввода.
+- <img align=top src=https://cloud.githubusercontent.com/assets/1113915/23470109/9b7f01a0-feb6-11e6-8e6b-4b6915bc5214.png>  [UXTextField](UXTextField) - поле ввода.
 - <img src="https://cloud.githubusercontent.com/assets/1113915/22550060/51eff8da-e95f-11e6-938b-ea2deb34aa2b.png" align="top" /> [UXListView](UXListView) - список.
 
