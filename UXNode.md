@@ -20,7 +20,7 @@
 #### Методы
 - [Конструктор](#__construct) `__construct`
 - Системные
- - [data()](#data), [free()](#free), [isFree()](#isfree), [lookup()](#lookup), [lookupAll()](#lookupall)
+    - [data()](#data), [free()](#free), [isFree()](#isfree), [lookup()](#lookup), [lookupAll()](#lookupall)
 - Внешний вид
  - [relocate()](#relocate), [resize()](#resize), [hide()](#hide), [show()](#show), [toggle()](#toggle), [toFront()](#tofront), [toBack()](#toback), [requestFocus()](#requestfocus), [snapshot()](#snapshot), [screenToLocal()](#screentolocal)
 - События
