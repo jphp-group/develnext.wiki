@@ -9,7 +9,7 @@
 
 #### Свойства
 - Системные
-  - [id](#id-string), [parent](#parent-uxparent), [scene](#scene-uxscene), [form](#form-uxform),  [window](#window-uxwindow), [userData](#userdata-mixed)
+    - [id](#id-string), [parent](#parent-uxparent), [scene](#scene-uxscene), [form](#form-uxform),  [window](#window-uxwindow), [userData](#userdata-mixed)
 - Внешний вид
   - [style](#style-string), [effects](#effects-uxeffectpipeline), [clip](#clip-uxnode), [classes](#classes-uxlist), [classesString](#classesstring-string), [visible](#visible-bool), [enabled](#enabled-bool), [opacity](#opacity-double), [rotate](#rotate-double), [cursor](#cursor-string--uximage)
 - Позиция и размеры
