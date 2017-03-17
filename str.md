@@ -14,46 +14,46 @@ use std;
 #### Статичные методы
 
 - **Поиск по строке**
-  - `str :: `[`pos()`](#pos)
-  - `str :: `[`posIgnoreCase()`](#posignorecase)
-  - `str :: `[`lastPos()`](#lastpos)
-  - `str :: `[`lastPosIgnoreCase()`](#lastposignorecase)
-  - `str :: `[`contains()`](#contains)
-  - `str :: `[`count()`](#count)
+  - `str :: `[`pos()`](#pos) - _позиция подстроки_
+  - `str :: `[`posIgnoreCase()`](#posignorecase) - _позиция подстроки без регистро-зависимости_
+  - `str :: `[`lastPos()`](#lastpos) - _позиция подстроки с конца_
+  - `str :: `[`lastPosIgnoreCase()`](#lastposignorecase) - _позиция строки с конца без регистро-зависимости_
+  - `str :: `[`contains()`](#contains) - _содержит ли строку_
+  - `str :: `[`count()`](#count) - _количество подстрок в строке_
 
 - **Сравнение строк**
-  - `str :: `[`compare()`](#compare)
-  - `str :: `[`compareIgnoreCase()`](#compareignorecase)
-  - `str :: `[`equalsIgnoreCase()`](#equalsignorecase)
-  - `str :: `[`startsWith()`](#startswith)
-  - `str :: `[`endsWith()`](#endswith)
-  - `str :: `[`isNumber()`](#isnumber)
-  - `str :: `[`isLower()`](#islower)
-  - `str :: `[`isUpper()`](#isupper)
+  - `str :: `[`compare()`](#compare) - _сравнение 2х строк_
+  - `str :: `[`compareIgnoreCase()`](#compareignorecase) - _сравнение 2х строк без регистро-зависимости_
+  - `str :: `[`equalsIgnoreCase()`](#equalsignorecase) - _равны ли 2 строки не учитывая регистр_
+  - `str :: `[`startsWith()`](#startswith) - _начинается ли строка с подстроки_
+  - `str :: `[`endsWith()`](#endswith) - _кончается ли строка подстрокой_
+  - `str :: `[`isNumber()`](#isnumber) - _является ли строка числом_
+  - `str :: `[`isLower()`](#islower) - _все ли символы в строке в нижнем регистре_
+  - `str :: `[`isUpper()`](#isupper) - _все ли символы в строке в верхнем регистре_
 
 - **Преобразование строк**
-  - `str :: `[`sub()`](#sub)
-  - `str :: `[`lower()`](#lower)
-  - `str :: `[`lowerFirst()`](#lowerfirst)
-  - `str :: `[`upper()`](#upper)
-  - `str :: `[`upperFirst()`](#upperfirst)
-  - `str :: `[`length()`](#length)
-  - `str :: `[`replace()`](#replace)
-  - `str :: `[`repeat()`](#repeat)
-  - `str :: `[`trim()`](#trim)
-  - `str :: `[`trimRight()`](#trimright)
-  - `str :: `[`trimLeft()`](#trimleft)
-  - `str :: `[`reverse()`](#reverse)
-  - `str :: `[`shuffle()`](#shuffle)
-  - `str :: `[`random()`](#random)
-  - `str :: `[`split()`](#split)
-  - `str :: `[`join()`](#join)
-  - `str :: `[`encode()`](#encode)
-  - `str :: `[`decode()`](#decode)
-  - `str :: `[`format()`](#format)
-  - `str :: `[`uuid()`](#uuid)
-  - `str :: `[`hash()`](#hash)
-  - `str :: `[`lines()`](#lines)
+  - `str :: `[`sub()`](#sub) - _подстрока от строки_
+  - `str :: `[`lower()`](#lower) - _строка в нижнем регистре_
+  - `str :: `[`lowerFirst()`](#lowerfirst) - _строка с первым символом в нижнем регистре_
+  - `str :: `[`upper()`](#upper) - _строка в верхнем регистре_
+  - `str :: `[`upperFirst()`](#upperfirst) - _строка с первым символом в нижнем регистре_
+  - `str :: `[`length()`](#length) - _длина строки_
+  - `str :: `[`replace()`](#replace) - _заменить в строке_
+  - `str :: `[`repeat()`](#repeat) - _повторить строку несколько раз_
+  - `str :: `[`trim()`](#trim) - _убрать пустые символы строки слева и справа_
+  - `str :: `[`trimRight()`](#trimright) - _убрать пустые символы строки только справа_
+  - `str :: `[`trimLeft()`](#trimleft) - _убрать пустые символы строки только слева_
+  - `str :: `[`reverse()`](#reverse) - _перевернуть строку_
+  - `str :: `[`shuffle()`](#shuffle) - _перемешать символы в строке в случайном порядке_
+  - `str :: `[`random()`](#random) - _сгенерировать случайную строку_
+  - `str :: `[`split()`](#split) - _строка в массив с разделителем_
+  - `str :: `[`join()`](#join) - _массив в строку с разделителем_
+  - `str :: `[`encode()`](#encode) - _кодирование строки_
+  - `str :: `[`decode()`](#decode) - _декодирование строку в родную кодировку_
+  - `str :: `[`format()`](#format) - _форматирование строки_
+  - `str :: `[`uuid()`](#uuid) - _uuid генератор строк_
+  - `str :: `[`hash()`](#hash) - _хеширование строки_
+  - `str :: `[`lines()`](#lines) - _многострочный текст в массив_
 
 ---
 
