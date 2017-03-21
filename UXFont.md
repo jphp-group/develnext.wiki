@@ -42,6 +42,10 @@ use gui;
 ### `name` (string)
 Полное название шрифта.
 
+```php
+$this->button->font->name = 'Tahoma';
+```
+
 ---
 
 ### `family` (string)
