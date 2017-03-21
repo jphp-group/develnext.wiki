@@ -15,14 +15,14 @@ use action\Animation;
 
 #### Статичные методы
 
-- `Animation ::`[`fadeTo()`](#fadeto)
-- `Animation ::`[`fadeIn()`](#fadein)
-- `Animation ::`[`fadeOut()`](#fadeout)
-- `Animation ::`[`scaleTo()`](#scaleto)
-- `Animation ::`[`stopScale()`](#stopscale)
-- `Animation ::`[`moveTo()`](#moveto)
-- `Animation ::`[`stopMove()`](#stopmove)
-- `Animation ::`[`displace()`](#displace)
+- `Animation ::`[`fadeTo()`](#fadeto) - _анимация изменения прозрачности_
+- `Animation ::`[`fadeIn()`](#fadein) - _анимация появления_
+- `Animation ::`[`fadeOut()`](#fadeout) - _анимация затухания_
+- `Animation ::`[`scaleTo()`](#scaleto) - _анимация изменения масштаба_
+- `Animation ::`[`stopScale()`](#stopscale) - _остановить анимацию изменения масштаба_
+- `Animation ::`[`moveTo()`](#moveto) - _анимация перемещения к точке_
+- `Animation ::`[`stopMove()`](#stopmove) - _остановить анимацию перемещения_
+- `Animation ::`[`displace()`](#displace) - _анимация смещения_
 
 ---
 
