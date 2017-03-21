@@ -43,7 +43,8 @@ use gui;
 Полное название шрифта.
 
 ```php
-$this->button->font->name = 'Tahoma';
+alert($this->button->font->name); // отобразить название шрифта кнопки
+$this->button->font->name = 'Tahoma'; // изменить шрифт кнопки, работает начиная с DN 16.5.0
 ```
 
 ---
