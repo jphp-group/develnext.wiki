@@ -9,9 +9,9 @@
 ---
 
 #### Свойства
-- `->`[`tooltip`](#tooltip-uxtooltip)
-- `->`[`tooltipText`](#tooltipText)
-- `->`[`contextMenu`](#contextmenu)
+- `->`[`tooltip`](#tooltip-uxtooltip) - _подсказка_
+- `->`[`tooltipText`](#tooltipText) - _текст подсказки_
+- `->`[`contextMenu`](#contextmenu) - _контекстное меню_
 - См. у класса родителя [`UXRegion`](UXRegion).
 
 #### Методы
