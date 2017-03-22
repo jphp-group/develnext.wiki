@@ -7,13 +7,13 @@
 ---
 
 #### Свойства
-- `->`[`childrenUnmodifiable`](#childrenunmodifiable-uxlist)
-- `->`[`stylesheets`](#stylesheets-uxlist)
+- `->`[`childrenUnmodifiable`](#childrenunmodifiable-uxlist) - _внутренние компоненты_
+- `->`[`stylesheets`](#stylesheets-uxlist) - _список css стилей в виде ресурсов_
 - См. у класса родителя [`UXNode`](UXNode).
 
 #### Методы
-- `->`[`findFocusedNode()`](#findfocusednode)
-- `->`[`requestLayout()`](#requestLayout)
+- `->`[`findFocusedNode()`](#findfocusednode) - _найти внутри объект с фокусом_
+- `->`[`requestLayout()`](#requestLayout) - _перевести фокус на объект_
 - См. у класса родителя [`UXNode`](UXNode).
 
 ---
