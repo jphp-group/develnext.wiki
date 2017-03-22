@@ -18,6 +18,7 @@ use std;
 - `arr ::`[`of()`](#of) - _массив из итерируемого значения_
 - `arr ::`[`toList()`](#tolist) - _превратить в список_
 - `arr ::`[`keys()`](#keys) - _ключи массива_
+- `arr ::`[`values()`](#values) - _значения массива_
 - `arr ::`[`combine()`](#combine) - _массив из двух массивов ключей и значений_
 - `arr ::`[`map()`](#map) - _map над массивом_
 - `arr ::`[`flatten()`](#flatten) - _сделать массив плоским_
@@ -122,6 +123,22 @@ arr::keys(array $array): array
 $array = ['x' => 20, 'y' => 30];
 
 var_dump(arr::keys($array)); // выведет ['x', 'y']
+```
+
+---
+
+### `values()`
+```php
+arr::values(array|Iterator $array): array
+```
+> ⚠️ Метод появился начиная с DevelNext 16.5.0
+
+Метод возвращает значения массива `$array`, похожая функция `array_values()`.
+
+```php
+$array = ['x' => 20, 'y' => 30];
+
+var_dump(arr::values($array)); // выведет [0 => 20, 1 => 30]
 ```
 
 ---
