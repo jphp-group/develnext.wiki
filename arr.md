@@ -30,6 +30,8 @@ use std;
 - `arr ::`[`unshift()`](#unshift) - _вставить элементы в начало_
 - `arr ::`[`first()`](#first) - _первый элемент_
 - `arr ::`[`firstKey()`](#firstkey) - _первый ключ массива_
+- `arr ::`[`last()`](#last) - _последний элемент_
+- `arr ::`[`lastKey()`](#lastkey) - _последний ключ_
 - `arr ::`[`reverse()`](#reverse) - _перевернуть массив_
 
 ---
@@ -296,6 +298,34 @@ arr::first(array|Traversable $collection): mixed
 arr::firstKey(array|Traversable $collection): string|int|null
 ```
 Возвращает первый ключ коллекции (массива или итератора).
+
+---
+
+
+### `last()`
+```php
+arr::last(array $collection): mixed
+```
+> ⚠️ Метод появился начиная с DevelNext 16.5.0
+
+Возвращает последний элемент массива.
+
+```php
+$arr = ['abc', 'xyz', 'foo', 'bar'];
+
+$last = arr::last($arr);
+alert($last); // покажет bar
+```
+
+---
+
+### `lastKey()`
+```php
+arr::lastKey(array $collection): string|int|null
+```
+> ⚠️ Метод появился начиная с DevelNext 16.5.0
+
+Возвращает последний ключ массива.
 
 ---
 
