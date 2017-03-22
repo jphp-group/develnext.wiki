@@ -9,18 +9,18 @@
 ---
 
 #### Свойства
-- `->`[`minSize`](#minsize-array)
-- `->`[`maxSize`](#maxsize-array)
-- `->`[`minWidth`](#minwidth-double)
-- `->`[`minHeight`](#minheight-double)
-- `->`[`maxWidth`](#maxwidth-double)
-- `->`[`maxHeight`](#maxheight-double)
-- `->`[`padding`](#padding-double--array)
-- `->`[`paddingLeft`](#paddingleft-double)
-- `->`[`paddingRight`](#paddingright-double)
-- `->`[`paddingTop`](#paddingtop-double)
-- `->`[`paddingBottom`](#paddingbottom-double)
-- `->`[`backgroundColor`](#backgroundcolor-uxcolor)
+- `->`[`minSize`](#minsize-array) - _минимальные размеры (ширина и высота)_
+- `->`[`maxSize`](#maxsize-array) - _максимальные размеры (ширина и высота)_
+- `->`[`minWidth`](#minwidth-double) - _минимальная ширина_
+- `->`[`minHeight`](#minheight-double) - _минимальная высота_
+- `->`[`maxWidth`](#maxwidth-double) - _максимальная ширина_
+- `->`[`maxHeight`](#maxheight-double) - _максимальная высота_
+- `->`[`padding`](#padding-double--array) - _внутренние отступы_
+- `->`[`paddingLeft`](#paddingleft-double) - _внутренний левый отступ_
+- `->`[`paddingRight`](#paddingright-double) - _внутренний правый отступ_
+- `->`[`paddingTop`](#paddingtop-double) - _внутренний верхний отступ_
+- `->`[`paddingBottom`](#paddingbottom-double) - _внутренний нижний отступ_
+- `->`[`backgroundColor`](#backgroundcolor-uxcolor) - _цвет заднего фона_
 - См. у класса родителя [`UXParent`](UXParent).
 
 #### Методы
