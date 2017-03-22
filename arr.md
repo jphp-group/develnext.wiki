@@ -12,25 +12,25 @@ use std;
 ---
 
 #### Статичные методы
-- `arr ::`[`count()`](#count)
-- `arr ::`[`has()`](#has)
-- `arr ::`[`toArray()`](#toarray)
-- `arr ::`[`of()`](#of)
-- `arr ::`[`toList()`](#tolist)
-- `arr ::`[`keys()`](#keys)
-- `arr ::`[`combine()`](#combine)
-- `arr ::`[`map()`](#map)
-- `arr ::`[`flatten()`](#flatten)
-- `arr ::`[`sort()`](#sort)
-- `arr ::`[`sortByKeys()`](#sortbykeys)
-- `arr ::`[`peak()`](#peak)
-- `arr ::`[`push()`](#push)
-- `arr ::`[`pop()`](#pop)
+- `arr ::`[`count()`](#count) - _количество элементов_
+- `arr ::`[`has()`](#has) - _содержит ли элемент_
+- `arr ::`[`toArray()`](#toarray) - _итератор в массив_
+- `arr ::`[`of()`](#of) - _массив из итерируемого значения_
+- `arr ::`[`toList()`](#tolist) - _превратить в список_
+- `arr ::`[`keys()`](#keys) - _ключи массива_
+- `arr ::`[`combine()`](#combine) - _массив из двух массивов ключей и значений_
+- `arr ::`[`map()`](#map) - _map над массивом_
+- `arr ::`[`flatten()`](#flatten) - _сделать массив плоским_
+- `arr ::`[`sort()`](#sort) - _сортировка массива_
+- `arr ::`[`sortByKeys()`](#sortbykeys) - _сортировка массива по ключам_
+- `arr ::`[`peak()`](#peak) - _последний элемент_
+- `arr ::`[`push()`](#push) - _добавить в конец_
+- `arr ::`[`pop()`](#pop) - _удалить последний элемент и возвратить его_
 - `arr ::`[`shift()`](#shift)
-- `arr ::`[`unshift()`](#unshift)
-- `arr ::`[`first()`](#first)
-- `arr ::`[`firstKey()`](#firstkey)
-- `arr ::`[`reverse()`](#reverse)
+- `arr ::`[`unshift()`](#unshift) - _вставить элементы в начало_
+- `arr ::`[`first()`](#first) - _первый элемент_
+- `arr ::`[`firstKey()`](#firstkey) - _первый ключ массива_
+- `arr ::`[`reverse()`](#reverse) - _перевернуть массив_
 
 ---
 
