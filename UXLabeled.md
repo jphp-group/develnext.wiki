@@ -9,18 +9,18 @@
 ---
 
 #### Свойства
-- `->`[`alignment`](#alignment-string)
-- `->`[`textAlignment`](#textalignment-string)
-- `->`[`wrapText`](#wraptext-bool)
-- `->`[`underline`](#underline-bool)
-- `->`[`text`](#text-string)
-- `->`[`textColor`](#textcolor-uxcolor)
-- `->`[`font`](#font-uxfont)
-- `->`[`graphic`](#graphic-uxnode)
-- `->`[`graphicTextGap`](#graphictextgap-double)
-- `->`[`ellipsisString`](#ellipsisstring-string)
-- `->`[`contentDisplay`](#contentdisplay-string)
-- `->`[`mnemonicParsing`](#mnemonicparsing-bool)
+- `->`[`alignment`](#alignment-string) - _выравнивание_
+- `->`[`textAlignment`](#textalignment-string) - _выравнивание текста_
+- `->`[`wrapText`](#wraptext-bool) - _авто-перенос текста_
+- `->`[`underline`](#underline-bool) - _подчеркивать текст_
+- `->`[`text`](#text-string) - _текст_
+- `->`[`textColor`](#textcolor-uxcolor) - _цвет текста_
+- `->`[`font`](#font-uxfont) - _шрифт текста_
+- `->`[`graphic`](#graphic-uxnode) - _иконка_
+- `->`[`graphicTextGap`](#graphictextgap-double) - _отступ текста от иконки_
+- `->`[`ellipsisString`](#ellipsisstring-string) - _текст сокращения_
+- `->`[`contentDisplay`](#contentdisplay-string) - _место отображения иконки_
+- `->`[`mnemonicParsing`](#mnemonicparsing-bool) - _обрабатывать спец. символы в тексте_
 - См. у класса родителя [`UXControl`](UXControl).
 
 #### Методы
