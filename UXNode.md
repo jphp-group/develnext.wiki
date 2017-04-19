@@ -13,7 +13,7 @@
 - Внешний вид
   - [style](#style-string), [effects](#effects-uxeffectpipeline), [clip](#clip-uxnode), [classes](#classes-uxlist), [classesString](#classesstring-string), [visible](#visible-bool), [enabled](#enabled-bool), [opacity](#opacity-double), [rotate](#rotate-double), [cursor](#cursor-string--uximage)
 - Позиция и размеры
-  - [x](#x-double), [y](#y-double), [position](#position-array), [screenX](#screenX-double), [screenY](#screenY-double), [translateX](#translatex-double), [translateY](#translatey-double), [translateZ](#translatez-double), [width](#width-double), [height](#height-double), [size](#size-array), [scaleX](#scalex-double), [scaleY](#scaleY-double), [layoutBounds](#layoutbounds-array), [boundsInParent](#boundsinparent-array), [managed](#managed-bool)
+  - [x](#x-double), [y](#y-double), [position](#position-array), [screenX](#screenx-double), [screenY](#screeny-double), [translateX](#translatex-double), [translateY](#translatey-double), [translateZ](#translatez-double), [width](#width-double), [height](#height-double), [size](#size-array), [scaleX](#scalex-double), [scaleY](#scaleY-double), [layoutBounds](#layoutbounds-array), [boundsInParent](#boundsinparent-array), [managed](#managed-bool)
 - Другое
   - [mouseTransparent](#mousetransparent-bool), [focused](#focused-bool), [focusTraversable](#focustraversable-bool)
 
