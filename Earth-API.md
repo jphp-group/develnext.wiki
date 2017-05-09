@@ -21,6 +21,7 @@ https://api.develnext.org/data/v1/
 ```
   GET  https://api.develnext.org/data/v1/ip/{ip-address}
 ```
+> `{ip-address}` - можно передать любой ip версии 4 или ключевое слово `current`, чтобы использовать ip от клиента, который сделал запрос.
 
 Метод возвращает следующую информацию об IP:
 
@@ -76,4 +77,9 @@ GET  https://api.develnext.org/data/v1/ip/108.70.12.107
   },
   "postal":"29210"
 }
+```
+
+Вернуть информацию о текущем IP клиента.
+```
+GET  https://api.develnext.org/data/v1/ip/current
 ```
