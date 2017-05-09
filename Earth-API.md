@@ -17,6 +17,11 @@ https://api.develnext.org/data/v1/
 <a name=ip />
 
 ## Информация об IP
+
+```
+  GET  https://api.develnext.org/data/v1/ip/{ip-address}
+```
+
 Метод возвращает следующую информацию об IP:
 
 - hostname - имя хоста, если оно имеется.
@@ -25,10 +30,6 @@ https://api.develnext.org/data/v1/
 - continent - код континента, к которому принадлежит ip, например `EU` или `NA`.
 - location - временная зона и широта/долгота местоположения по ip.
 - postal - почтовый индекс.
-
-```
-  GET  https://api.develnext.org/data/v1/ip/{ip-address}
-```
 
 Пример запроса и ответа:
 ```json
