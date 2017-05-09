@@ -9,8 +9,8 @@ https://api.develnext.org/data/v1/
 
 ### Методы
 
-- [Информация об IP](#ip)
-- [QR Код (генерация)](#qr-code)
+- [Информация об IP](#ip) (`/data/v1/ip/...`)
+- [QR Код (генерация)](#qr-code) (`/data/v1/qr-code/...`)
 
 ---
 
