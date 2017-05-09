@@ -10,4 +10,13 @@ https://api.develnext.org/data/v1/
 ### Методы
 
 - [Информация об IP](#ip)
-- [QR Коды (генерация)](#qr-code)
+- [QR Код (генерация)](#qr-code)
+
+---
+
+<a name=ip />
+
+## Информация об IP
+
+> GET https://api.develnext.org/data/v1/ip/{ip-address}
+
