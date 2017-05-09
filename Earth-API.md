@@ -98,8 +98,7 @@ GET  https://api.develnext.org/data/v1/ip/current
 GET https://api.develnext.org/data/v1/qr-code/generate?text={text}&size={size}
 ```
 
-Где параметры:
-
+_Где параметры:_
 - `{text}` - текст для конвертирования (обязательный).
 - `{size}` - размер изображения результата QR кодирования, от 64 до 1024 пикселей.
 
@@ -108,5 +107,4 @@ _Варианты кодов ответа:_
 - `400` - если параметры переданы неверно, ответ в виде строки.
 
 > Пример (перейдите по ссылке):
-
-> https://api.develnext.org/data/v1/qr-code/generate?text=DevelNext&size=300
+https://api.develnext.org/data/v1/qr-code/generate?text=DevelNext&size=300
