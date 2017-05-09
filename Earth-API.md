@@ -22,47 +22,49 @@ https://api.develnext.org/data/v1/
   GET  https://api.develnext.org/data/v1/ip/{ip-address}
 ```
 
-Пример ответа:
+Пример запроса и ответа:
 ```json
+GET  https://api.develnext.org/data/v1/ip/108.70.12.107
+
 {
-	"ip": "108.70.12.107",
-	"hostname": "108-70-12-107.lightspeed.clmasc.sbcglobal.net",
-	"city": {
-		"id": 4575352,
-		"name": "Columbia",
-		"names": {
-			"de": "Columbia",
-			"ru": "Колумбия",
-			"pt-BR": "Colúmbia",
-			"ja": "コロンビア",
-			"en": "Columbia",
-			"fr": "Columbia",
-			"zh-CN": "哥伦比亚",
-			"es": "Columbia"
-		}
-	},
-	"country": {
-		"id": 6252001,
-		"iso": "US",
-		"name": "United States",
-		"names": {
-			"de": "USA",
-			"ru": "США",
-			"pt-BR": "Estados Unidos",
-			"ja": "アメリカ合衆国",
-			"en": "United States",
-			"fr": "États-Unis",
-			"zh-CN": "美国",
-			"es": "Estados Unidos"
-		}
-	},
-	"continent": "NA",
-	"location": {
-		"latitude": 34.0484,
-		"longitude": -81.111,
-		"timeZone": "America/New_York",
-		"population": null
-	},
-	"postal": "29210"
+  "ip":"108.70.12.107",
+  "hostname":"108-70-12-107.lightspeed.clmasc.sbcglobal.net",
+  "city":{
+    "id":4575352,
+    "name":"Columbia",
+    "names":{
+      "de":"Columbia",
+      "ru":"Колумбия",
+      "pt-BR":"Colúmbia",
+      "ja":"コロンビア",
+      "en":"Columbia",
+      "fr":"Columbia",
+      "zh-CN":"哥伦比亚",
+      "es":"Columbia"
+    }
+  },
+  "country":{
+    "id":6252001,
+    "iso":"US",
+    "name":"United States",
+    "names":{
+      "de":"USA",
+      "ru":"США",
+      "pt-BR":"Estados Unidos",
+      "ja":"アメリカ合衆国",
+      "en":"United States",
+      "fr":"États-Unis",
+      "zh-CN":"美国",
+      "es":"Estados Unidos"
+    }
+  },
+  "continent":"NA",
+  "location":{
+    "latitude":34.0484,
+    "longitude":-81.111,
+    "timeZone":"America/New_York",
+    "population":null
+  },
+  "postal":"29210"
 }
 ```
