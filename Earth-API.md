@@ -18,5 +18,7 @@ https://api.develnext.org/data/v1/
 
 ## Информация об IP
 
-> GET https://api.develnext.org/data/v1/ip/{ip-address}
+```
+GET https://api.develnext.org/data/v1/ip/{ip-address}
+```
 
