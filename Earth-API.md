@@ -87,3 +87,21 @@ GET  https://api.develnext.org/data/v1/ip/current
 
 Формат ответа см. выше.
 ```
+
+---
+
+
+## QR Код (генерация)
+Метод позволяет сконвертировать любой текст не более `2048` символов в изображение QR кода.
+
+```
+GET https://api.develnext.org/data/v1/qr-code/generate?text={text}&size={size}
+```
+
+Где параметры:
+
+- `{text}` - текст для конвертирования (обязательный).
+- `{size}` - размер изображения результата QR кодирования, от 64 до 1024 пикселей.
+
+Пример (перейдите по ссылке):
+> https://api.develnext.org/data/v1/qr-code/generate?text=DevelNext&size=300
