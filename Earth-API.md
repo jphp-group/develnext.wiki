@@ -8,3 +8,6 @@ https://api.develnext.org/data/v1/
 ---
 
 ### Методы
+
+- [Информация об IP](#ip)
+- [QR Коды (генерация)](#qr-code)
