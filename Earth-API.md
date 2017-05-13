@@ -135,6 +135,7 @@ _Пример запросов_
 ```
 GET https://api.develnext.org/data/v1/quote/random?minRating=10
 GET https://api.develnext.org/data/v1/quote/random?tags=свобода
+GET https://api.develnext.org/data/v1/quote/random?tags=счастье|свобода
 GET https://api.develnext.org/data/v1/quote/random?tags=свобода&minRating=12
 GET https://api.develnext.org/data/v1/quote/random?subject=цветы
 ```
@@ -208,6 +209,72 @@ _Пример ответа_
     "count":24,
     "minRating":0,
     "maxRating":551
+  }
+]
+```
+
+---
+
+#### Список всех доступных тегов
+Для того, чтобы получить список всех доступных тегов, используйте следующий метод:
+
+> Метод также возвращает статистику каждого тега (количество цитат `count`, минимальный и максимальный рейтинг в данном теге).
+
+```
+GET https://api.develnext.org/data/v1/quote/tags
+```
+
+
+_Пример ответа_
+```json
+[
+  {
+    "value":"Жизненные цитаты",
+    "count":1121,
+    "minRating":-4,
+    "maxRating":885
+  },
+  {
+    "value":"Ироничные цитаты",
+    "count":678,
+    "minRating":-2,
+    "maxRating":674
+  },
+  {
+    "value":"Смешные цитаты",
+    "count":572,
+    "minRating":-2,
+    "maxRating":1079
+  },
+  {
+    "value":"Саркастичные цитаты",
+    "count":427,
+    "minRating":-1,
+    "maxRating":434
+  },
+  {
+    "value":"Грустные цитаты",
+    "count":388,
+    "minRating":0,
+    "maxRating":290
+  },
+  {
+    "value":"Мудрые цитаты",
+    "count":379,
+    "minRating":-2,
+    "maxRating":823
+  },
+  {
+    "value":"любовь",
+    "count":343,
+    "minRating":-1,
+    "maxRating":699
+  },
+  {
+    "value":"человек, люди",
+    "count":302,
+    "minRating":0,
+    "maxRating":405
   }
 ]
 ```
