@@ -120,5 +120,39 @@ https://api.develnext.org/data/v1/qr-code/generate?text=DevelNext&size=300
 Следующие методы позволяют получать случайные известные цитаты на заданные темы.
 
 ```
-GET https://api.develnext.org/data/v1/quote/random?minRating={minRating}&subject={subject}&tags={tags}
+GET https://api.develnext.org/data/v1/quote/random?minRating={?}&subject={?}&tags={?}
+```
+
+_Где все параметры не обязательны:_
+
+- `minRating` - минимальный рейтинг цитаты от 0 до 1000+.
+- `subject` - тема цитаты
+- `tags` - список тегов цитат, разделителем выступает символ `|`.
+
+_Пример запросов_
+```
+GET https://api.develnext.org/data/v1/quote/random?minRating=10
+GET https://api.develnext.org/data/v1/quote/random?tags=свобода
+GET https://api.develnext.org/data/v1/quote/random?tags=свобода&minRating=12
+GET https://api.develnext.org/data/v1/quote/random?subject=цветы
+```
+
+_Пример ответа_
+```
+{
+  "id":"5916fc7a2f0a0d0abcf3e277",
+  "text":"Нет ничего более стимулирующего, чем когда всё идёт не так, как надо. (Нет ничего более стимулирующего, чем дело, где все идет против тебя.)",
+  "source":{
+    "name":null,
+    "author":"Шерлок Холмс",
+    "authorType":"Цитируемый персонаж",
+    "type":null
+  },
+  "subject":"мотивация",
+  "tags":[
+    "стимул",
+    "Мотивирующие цитаты"
+  ],
+  "rating":165
+}
 ```
