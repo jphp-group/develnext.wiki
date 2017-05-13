@@ -119,6 +119,8 @@ https://api.develnext.org/data/v1/qr-code/generate?text=DevelNext&size=300
 ## Цитаты и афоризмы
 Следующие методы позволяют получать случайные известные цитаты на заданные темы.
 
+#### Случайная цитата
+
 ```
 GET https://api.develnext.org/data/v1/quote/random?minRating={?}&subject={?}&tags={?}
 ```
@@ -155,4 +157,55 @@ _Пример ответа_
   ],
   "rating":165
 }
+```
+
+#### Список всех доступных тем
+Для того, чтобы получить список всех доступных тем, используйте следующий метод:
+
+> Метод также возвращает статистику каждой темы (количество цитат на тему `count`, минимальный и максимальный рейтинг в данной теме).
+
+```
+GET https://api.develnext.org/data/v1/quote/subjects
+```
+
+_Пример ответа_
+```
+[  
+  {  
+    "value":"профессия",
+    "count":32,
+    "minRating":0,
+    "maxRating":91
+  },
+  {  
+    "value":"объяснение",
+    "count":26,
+    "minRating":0,
+    "maxRating":161
+  },
+  {  
+    "value":"цветы",
+    "count":26,
+    "minRating":1,
+    "maxRating":272
+  },
+  {  
+    "value":"долг",
+    "count":25,
+    "minRating":0,
+    "maxRating":85
+  },
+  {  
+    "value":"неприятности",
+    "count":24,
+    "minRating":0,
+    "maxRating":191
+  },
+  {  
+    "value":"время",
+    "count":24,
+    "minRating":0,
+    "maxRating":551
+  }
+]
 ```
