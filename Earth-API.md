@@ -12,6 +12,7 @@ https://api.develnext.org/data/v1/
 
 - [Информация об IP](#ip) (`/data/v1/ip/...`)
 - [QR Код (генерация)](#qr-code) (`/data/v1/qr-code/...`)
+- [Цитаты и афоризмы](#quote) (`/data/v1/quote/...`)
 
 ---
 
@@ -110,3 +111,14 @@ _Варианты кодов ответа:_
 
 > Пример (перейдите по ссылке):
 https://api.develnext.org/data/v1/qr-code/generate?text=DevelNext&size=300
+
+---
+
+<a name=quote />
+
+## Цитаты и афоризмы
+Следующие методы позволяют получать случайные известные цитаты на заданные темы.
+
+```
+GET https://api.develnext.org/data/v1/quote/random?minRating={minRating}&subject={subject}&tags={tags}
+```
