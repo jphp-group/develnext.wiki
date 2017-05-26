@@ -86,6 +86,12 @@
 ### `graphic` ([UXNode](UXNode))
 Иконка компонента, любой визуальный компонент, в том числе и изображения.
 
+```php
+// задать иконку
+$image = new UXImage('path/to/image.png');
+$this->button->graphic = new UXImageView($image);
+```
+
 ---
 
 ### `graphicTextGap` (double)
