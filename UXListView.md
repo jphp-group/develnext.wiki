@@ -147,7 +147,7 @@ scrollTo(int $index)
 ```
 Проскролить к элементу под индексом `$index`, индексация начинается с нуля. См. также [`selectedIndex`](#selectedindex-int) и [`focusedIndex`](#focusedindex-int).
 
---
+---
 
 ### `edit()`
 ```php
